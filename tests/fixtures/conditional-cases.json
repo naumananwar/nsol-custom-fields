@@ -1,0 +1,140 @@
+{
+	"rules": [
+		{ "op": "==empty", "actual": null, "expected": "", "result": true },
+		{ "op": "==empty", "actual": "", "expected": "", "result": true },
+		{ "op": "==empty", "actual": [], "expected": "", "result": true },
+		{ "op": "==empty", "actual": [""], "expected": "", "result": true },
+		{ "op": "==empty", "actual": "0", "expected": "", "result": false },
+		{ "op": "==empty", "actual": "a", "expected": "", "result": false },
+		{ "op": "!=empty", "actual": null, "expected": "", "result": false },
+		{ "op": "!=empty", "actual": "0", "expected": "", "result": true },
+		{ "op": "!=empty", "actual": ["a"], "expected": "", "result": true },
+		{ "op": "==", "actual": "a", "expected": "a", "result": true },
+		{ "op": "==", "actual": ["a", "b"], "expected": "b", "result": true },
+		{ "op": "==", "actual": "a", "expected": "b", "result": false },
+		{ "op": "==", "actual": null, "expected": "a", "result": false },
+		{ "op": "==", "actual": "1", "expected": "1", "result": true },
+		{ "op": "==", "actual": 1, "expected": "1", "result": true },
+		{ "op": "!=", "actual": ["a", "b"], "expected": "c", "result": true },
+		{ "op": "!=", "actual": ["a"], "expected": "a", "result": false },
+		{ "op": "!=", "actual": null, "expected": "a", "result": true },
+		{ "op": "==contains", "actual": "hello world", "expected": "wor", "result": true },
+		{ "op": "==contains", "actual": ["xyz", "abc"], "expected": "bc", "result": true },
+		{ "op": "==contains", "actual": "abc", "expected": "", "result": false },
+		{ "op": "==contains", "actual": null, "expected": "a", "result": false },
+		{ "op": "==contains", "actual": "abc", "expected": "ABC", "result": false },
+		{ "op": "==pattern", "actual": "abc123", "expected": "^[a-z]+\\d+$", "result": true },
+		{ "op": "==pattern", "actual": "ABC", "expected": "^[a-z]+$", "result": false },
+		{ "op": "==pattern", "actual": ["x", "12"], "expected": "^\\d+$", "result": true },
+		{ "op": "==pattern", "actual": "a", "expected": "(", "result": false },
+		{ "op": "==pattern", "actual": null, "expected": ".*", "result": false },
+		{ "op": "==pattern", "actual": "a", "expected": "", "result": false },
+		{ "op": "==pattern", "actual": "a/b", "expected": "a/b", "result": true },
+		{ "op": "nonsense", "actual": "a", "expected": "a", "result": false }
+	],
+	"visibility": [
+		{
+			"name": "simple equality shows the dependent field",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_b", "type": "text", "conditional_logic": [[{ "field": "field_a", "operator": "==", "value": "x" }]] }
+			],
+			"values": { "field_a": "x" },
+			"visible": { "field_a": true, "field_b": true }
+		},
+		{
+			"name": "equality fails",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_b", "type": "text", "conditional_logic": [[{ "field": "field_a", "operator": "==", "value": "x" }]] }
+			],
+			"values": { "field_a": "y" },
+			"visible": { "field_a": true, "field_b": false }
+		},
+		{
+			"name": "OR of AND groups",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_b", "type": "text", "conditional_logic": [] },
+				{ "key": "field_c", "type": "text", "conditional_logic": [
+					[{ "field": "field_a", "operator": "==", "value": "1" }, { "field": "field_b", "operator": "==", "value": "1" }],
+					[{ "field": "field_a", "operator": "==", "value": "2" }]
+				] }
+			],
+			"values": { "field_a": "2", "field_b": "0" },
+			"visible": { "field_a": true, "field_b": true, "field_c": true }
+		},
+		{
+			"name": "AND group needs every rule",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_b", "type": "text", "conditional_logic": [] },
+				{ "key": "field_c", "type": "text", "conditional_logic": [
+					[{ "field": "field_a", "operator": "==", "value": "1" }, { "field": "field_b", "operator": "==", "value": "1" }]
+				] }
+			],
+			"values": { "field_a": "1", "field_b": "0" },
+			"visible": { "field_a": true, "field_b": true, "field_c": false }
+		},
+		{
+			"name": "a hidden field counts as empty for its dependents (chain)",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_b", "type": "text", "conditional_logic": [[{ "field": "field_a", "operator": "==", "value": "x" }]] },
+				{ "key": "field_c", "type": "text", "conditional_logic": [[{ "field": "field_b", "operator": "==", "value": "1" }]] }
+			],
+			"values": { "field_a": "y", "field_b": "1" },
+			"visible": { "field_a": true, "field_b": false, "field_c": false }
+		},
+		{
+			"name": "a hidden field satisfies an empty rule",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_b", "type": "text", "conditional_logic": [[{ "field": "field_a", "operator": "==", "value": "x" }]] },
+				{ "key": "field_c", "type": "text", "conditional_logic": [[{ "field": "field_b", "operator": "==empty", "value": "" }]] }
+			],
+			"values": { "field_a": "y", "field_b": "1" },
+			"visible": { "field_a": true, "field_b": false, "field_c": true }
+		},
+		{
+			"name": "a hidden tab hides the fields inside it until the next tab",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_t1", "type": "tab", "conditional_logic": [[{ "field": "field_a", "operator": "==", "value": "show" }]] },
+				{ "key": "field_f1", "type": "text", "conditional_logic": [] },
+				{ "key": "field_t2", "type": "tab", "conditional_logic": [] },
+				{ "key": "field_f2", "type": "text", "conditional_logic": [] }
+			],
+			"values": { "field_a": "hide" },
+			"visible": { "field_a": true, "field_t1": false, "field_f1": false, "field_t2": true, "field_f2": true }
+		},
+		{
+			"name": "a visible tab keeps its fields",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_t1", "type": "tab", "conditional_logic": [[{ "field": "field_a", "operator": "==", "value": "show" }]] },
+				{ "key": "field_f1", "type": "text", "conditional_logic": [] }
+			],
+			"values": { "field_a": "show" },
+			"visible": { "field_a": true, "field_t1": true, "field_f1": true }
+		},
+		{
+			"name": "circular rules terminate",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [[{ "field": "field_b", "operator": "==", "value": "1" }]] },
+				{ "key": "field_b", "type": "text", "conditional_logic": [[{ "field": "field_a", "operator": "==", "value": "1" }]] }
+			],
+			"values": { "field_a": "1", "field_b": "1" },
+			"visible": { "field_a": true, "field_b": true }
+		},
+		{
+			"name": "missing value is treated as empty",
+			"fields": [
+				{ "key": "field_a", "type": "text", "conditional_logic": [] },
+				{ "key": "field_b", "type": "text", "conditional_logic": [[{ "field": "field_a", "operator": "==empty", "value": "" }]] }
+			],
+			"values": {},
+			"visible": { "field_a": true, "field_b": true }
+		}
+	]
+}

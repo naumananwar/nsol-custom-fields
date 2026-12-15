@@ -1,0 +1,4912 @@
+# Copyright (C) 2026 Nauman Anwar
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Nsol Custom Fields 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/nsol-custom-fields\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-21T10:04:28+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: nsol-custom-fields\n"
+
+#. Plugin Name of the plugin
+#: nsol-custom-fields.php
+#: src/Admin/Admin.php:63
+#: src/Admin/Pages/DashboardPage.php:30
+#: src/Integrations/Elementor/Bootstrap.php:45
+msgid "Nsol Custom Fields"
+msgstr ""
+
+#. Description of the plugin
+#: nsol-custom-fields.php
+msgid "A complete custom fields toolkit: field groups, repeaters, flexible content, post types, taxonomies, options pages, blocks and ACF migration."
+msgstr ""
+
+#. Author of the plugin
+#: nsol-custom-fields.php
+msgid "Nauman Anwar"
+msgstr ""
+
+#: src/Admin/Admin.php:64
+#: src/Content/Kinds/PostTypeKind.php:62
+msgid "Custom Fields"
+msgstr ""
+
+#: src/Admin/Admin.php:75
+#: src/Admin/Admin.php:76
+#: src/Content/Kinds/OptionsPageKind.php:51
+msgid "Dashboard"
+msgstr ""
+
+#. translators: %s: options page slug
+#: src/Admin/Admin.php:84
+#: src/Admin/Admin.php:85
+#: src/Admin/Pages/DashboardPage.php:33
+#: src/Content/OptionsPages.php:124
+#: src/Storage/PostTypes.php:59
+#: assets/src/js/builder/components/ListView.js:58
+#: assets/src/js/definitions/components/EditorView.js:120
+#: assets/src/js/definitions/components/EditorView.js:126
+msgid "Field Groups"
+msgstr ""
+
+#: src/Admin/Admin.php:104
+#: src/Admin/Admin.php:105
+#: assets/src/js/migration/App.js:172
+msgid "Import / Migration"
+msgstr ""
+
+#: src/Admin/Admin.php:113
+#: src/Admin/Admin.php:114
+#: src/Admin/Pages/ImportExportPage.php:258
+msgid "Export / Import"
+msgstr ""
+
+#: src/Admin/Admin.php:122
+#: src/Admin/Admin.php:123
+#: src/Admin/Admin.php:166
+#: src/Admin/Pages/SettingsPage.php:90
+#: src/Content/Kinds/OptionsPageKind.php:60
+#: assets/src/js/builder/components/EditorView.js:11
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/ErrorBag.php:57
+#: src/Admin/PostMetabox.php:194
+msgid "Some custom fields were not saved:"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:21
+#: src/Admin/Pages/DefinitionsPage.php:21
+#: src/Admin/Pages/FieldGroupsPage.php:19
+#: src/Admin/Pages/ImportExportPage.php:245
+#: src/Admin/Pages/MigrationPage.php:19
+#: src/Admin/Pages/SettingsPage.php:85
+#: src/Content/OptionsPages.php:95
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:34
+#: src/Storage/PostTypes.php:77
+#: assets/src/js/builder/components/EditorView.js:9
+#: assets/src/js/builder/components/ListView.js:83
+#: assets/src/js/migration/components/PreviewStep.js:72
+msgid "Fields"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:35
+#: src/Content/Kinds/PostTypeKind.php:38
+msgid "Post Types"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:36
+#: src/Content/Kinds/PostTypeKind.php:98
+#: src/Content/Kinds/TaxonomyKind.php:43
+#: assets/src/js/migration/components/PreviewStep.js:43
+#: assets/src/js/migration/components/ReportView.js:85
+msgid "Taxonomies"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:37
+#: src/Content/Kinds/OptionsPageKind.php:38
+msgid "Options Pages"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:38
+#: src/Content/Kinds/BlockKind.php:26
+msgid "Blocks"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:43
+msgid "Recently modified groups"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:45
+msgid "No field groups have been created yet."
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:52
+#: assets/src/js/builder/components/EditorView.js:172
+#: assets/src/js/builder/components/ListView.js:115
+#: assets/src/js/definitions/components/EditorView.js:158
+#: assets/src/js/definitions/components/ListView.js:95
+#: assets/src/js/migration/components/OverviewStep.js:6
+#: assets/src/js/migration/components/OverviewStep.js:70
+msgid "Active"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:52
+#: assets/src/js/builder/components/ListView.js:115
+#: assets/src/js/definitions/components/ListView.js:95
+msgid "Inactive"
+msgstr ""
+
+#. translators: %s: human readable time difference, e.g. "2 hours"
+#: src/Admin/Pages/DashboardPage.php:57
+#, php-format
+msgid "Modified %s ago"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:67
+msgid "Migration status"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:69
+#: assets/src/js/migration/components/HistoryView.js:14
+msgid "No migration has been run."
+msgstr ""
+
+#. translators: 1: source name, 2: run status, 3: run mode
+#: src/Admin/Pages/DashboardPage.php:75
+#, php-format
+msgid "Last run: %1$s, status %2$s (%3$s)."
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:83
+msgid "Import / Migrate from ACF"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:87
+msgid "Environment"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:90
+msgid "Plugin version"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:91
+msgid "WordPress"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:92
+msgid "PHP"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:93
+msgid "Multisite"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:93
+#: src/Api/Display.php:83
+#: src/Integrations/Elementor/Source.php:187
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/Pages/DashboardPage.php:93
+#: src/Api/Display.php:83
+#: src/Integrations/Elementor/Source.php:187
+msgid "No"
+msgstr ""
+
+#: src/Admin/Pages/DefinitionsPage.php:23
+#: src/Admin/Pages/FieldGroupsPage.php:21
+#: src/Admin/Pages/MigrationPage.php:21
+#: assets/src/js/builder/App.js:51
+#: assets/src/js/builder/components/EditorView.js:58
+#: assets/src/js/builder/components/ListView.js:52
+#: assets/src/js/builder/components/LocationEditor.js:61
+#: assets/src/js/definitions/App.js:47
+#: assets/src/js/definitions/components/EditorView.js:48
+#: assets/src/js/definitions/components/ListView.js:36
+#: assets/src/js/migration/App.js:82
+#: assets/src/js/migration/components/HistoryView.js:7
+msgid "Loading…"
+msgstr ""
+
+#: src/Admin/Pages/DefinitionsPage.php:24
+#: src/Admin/Pages/MigrationPage.php:22
+msgid "This screen needs JavaScript."
+msgstr ""
+
+#: src/Admin/Pages/FieldGroupsPage.php:22
+msgid "The field group builder needs JavaScript."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:75
+msgid "Choose a file to import."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:78
+msgid "The file could not be uploaded (it may be larger than the server allows)."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:82
+msgid "The file could not be uploaded."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:86
+msgid "Choose a .json file exported by this plugin."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:89
+#: src/ImportExport/Bundle.php:137
+msgid "The file is larger than 5 MB."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:132
+#: src/Admin/Pages/ImportExportPage.php:380
+msgid "The uploaded file is no longer available. Upload it again."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:183
+#: src/Admin/Pages/SettingsPage.php:143
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:201
+msgid "Choose at least one item to export."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:206
+msgid "There is nothing to export for that choice."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:259
+msgid "Move field groups, individual fields, post types, taxonomies, options pages and blocks between sites as a JSON file. Saved values are not part of the file. To bring over an Advanced Custom Fields site, use Import / Migration."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:282
+msgid "Export"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:287
+msgid "What to export"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:288
+msgid "Everything: all field groups, post types, taxonomies, options pages and blocks"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:289
+msgid "Only what I choose below"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:293
+msgid "Choose what to export"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:295
+#: assets/src/js/migration/components/OverviewStep.js:75
+#: assets/src/js/migration/components/PreviewStep.js:67
+#: assets/src/js/migration/components/ReportView.js:68
+#: assets/src/js/migration/components/ReportView.js:70
+#: assets/src/js/migration/util.js:5
+msgid "Field groups"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:295
+msgid "(inactive)"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:316
+#: assets/src/js/migration/util.js:6
+msgid "Individual fields"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:319
+msgid "Download export file"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:332
+msgid "None yet."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:343
+#: assets/src/js/migration/components/HistoryView.js:35
+msgid "Import"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:344
+msgid "You will see what would happen to every item before anything is changed. Export first if you want a copy of what is here now."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:349
+msgid "Export file (.json, up to 5 MB)"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:353
+msgid "Upload and preview"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:360
+msgid "Skip anything that already exists"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:360
+msgid "Existing items stay exactly as they are."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:361
+#: assets/src/js/migration/util.js:23
+msgid "Update what already exists"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:361
+msgid "The file replaces the definition. Fields that only exist here are kept."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:362
+msgid "Import a copy of what already exists"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:362
+msgid "Added as a new inactive item with new keys."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:364
+msgid "If an item already exists here"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:387
+msgid "Field group"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:388
+#: src/Integrations/Elementor/Tags/Controls.php:35
+#: assets/src/js/builder/components/ConditionalEditor.js:57
+#: assets/src/js/migration/components/ReportView.js:139
+msgid "Field"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:389
+msgid "Post type"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:390
+#: src/Content/Kinds/TaxonomyKind.php:39
+#: src/Fields/Types/TaxonomyField.php:20
+#: src/Fields/Types/TaxonomyField.php:43
+msgid "Taxonomy"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:391
+#: src/Location/Rules/OptionsPageRule.php:25
+msgid "Options page"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:392
+#: src/Content/Kinds/BlockKind.php:22
+#: src/Fields/Types/CloneField.php:64
+#: src/Fields/Types/GroupField.php:51
+#: src/Location/Rules/BlockRule.php:22
+#: src/Location/Rules/BlockRule.php:25
+#: assets/src/js/builder/components/LayoutsEditor.js:89
+msgid "Block"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:395
+#: assets/src/js/migration/util.js:52
+msgid "Will create"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:396
+#: assets/src/js/migration/util.js:53
+msgid "Will update"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:397
+msgid "Will add a copy"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:398
+#: assets/src/js/migration/util.js:55
+msgid "Will skip"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:399
+#: assets/src/js/migration/util.js:56
+msgid "Cannot import"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:403
+#: assets/src/js/migration/components/PreviewStep.js:49
+msgid "Preview"
+msgstr ""
+
+#. translators: %s: file name
+#: src/Admin/Pages/ImportExportPage.php:404
+#, php-format
+msgid "File: %s. Nothing has been changed yet."
+msgstr ""
+
+#. translators: %s: file name
+#: src/Admin/Pages/ImportExportPage.php:404
+msgid "(pasted)"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:415
+msgid "Add the individual fields to this group"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:417
+msgid "The group named in the file"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:424
+msgid "Update preview"
+msgstr ""
+
+#. translators: 1..5: counts
+#: src/Admin/Pages/ImportExportPage.php:427
+#, php-format
+msgid "%1$d to create, %2$d to update, %3$d to copy, %4$d to skip, %5$d that cannot be imported."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:438
+msgid "Import this item"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:439
+#: src/Admin/Pages/ImportExportPage.php:498
+msgid "Item"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:440
+msgid "Kind"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:441
+#: assets/src/js/migration/components/PreviewStep.js:71
+#: assets/src/js/migration/components/PreviewStep.js:96
+msgid "What happens"
+msgstr ""
+
+#. translators: %s: item title
+#: src/Admin/Pages/ImportExportPage.php:450
+#, php-format
+msgid "Import %s"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:463
+msgid "The file has nothing to import."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:468
+msgid "Updating replaces definitions and cannot be undone from here. Export first if you want a copy of what is here now."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:471
+msgid "Import selected items"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:472
+#: assets/src/js/migration/components/RunStep.js:89
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:481
+msgid "These results are no longer available."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:485
+#: assets/src/js/migration/util.js:57
+msgid "Created"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:486
+#: assets/src/js/migration/util.js:58
+msgid "Updated"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:487
+msgid "Copy added"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:488
+#: assets/src/js/migration/util.js:60
+msgid "Skipped"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:489
+#: assets/src/js/migration/util.js:61
+msgid "Failed"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:493
+msgid "Import finished"
+msgstr ""
+
+#. translators: 1..5: counts
+#: src/Admin/Pages/ImportExportPage.php:494
+#, php-format
+msgid "%1$d created, %2$d updated, %3$d copied, %4$d skipped, %5$d failed."
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:499
+#: assets/src/js/migration/components/HistoryView.js:23
+#: assets/src/js/migration/components/ReportView.js:56
+#: assets/src/js/migration/components/ReportView.js:71
+#: assets/src/js/migration/components/ReportView.js:86
+#: assets/src/js/migration/components/ReportView.js:139
+msgid "Result"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:517
+msgid "View field groups"
+msgstr ""
+
+#: src/Admin/Pages/ImportExportPage.php:518
+msgid "Back to Export / Import"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:42
+#: src/Content/Kinds/BlockKind.php:62
+#: src/Content/Kinds/OptionsPageKind.php:65
+#: src/Content/Kinds/PostTypeKind.php:69
+#: src/Content/Kinds/TaxonomyKind.php:62
+msgid "General"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:44
+msgid "Google Maps API key"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:45
+msgid "Log level"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:46
+msgid "Uninstall"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:55
+msgid "Required by the Google Map field type. Create a key in the Google Cloud Console with the Maps JavaScript and Places APIs enabled."
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:61
+msgid "Off"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:62
+msgid "Errors only"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:63
+msgid "Errors and warnings"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:64
+msgid "Everything (debug)"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:78
+msgid "Delete field group, field and migration configuration when the plugin is deleted."
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:80
+msgid "Saved field values (post, user, term and options meta) are never deleted."
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:93
+msgid "Log cleared."
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:104
+msgid "Log"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:106
+msgid "The log is empty."
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:111
+msgid "Time"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:112
+msgid "Level"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:113
+#: src/Fields/Types/MessageField.php:18
+#: src/Fields/Types/MessageField.php:39
+#: src/Fields/Types/TrueFalseField.php:31
+msgid "Message"
+msgstr ""
+
+#: src/Admin/Pages/SettingsPage.php:134
+msgid "Clear log"
+msgstr ""
+
+#. translators: %s: error message
+#: src/Blocks/BlockRenderer.php:87
+#, php-format
+msgid "The block template failed: %s"
+msgstr ""
+
+#. translators: %s: template path
+#: src/Blocks/BlockRenderer.php:111
+#, php-format
+msgid "No template found for this block. Create %s in your theme."
+msgstr ""
+
+#: src/Content/DefinitionRepository.php:98
+#: src/Content/DefinitionRepository.php:165
+#: src/Rest/DefinitionsController.php:111
+#: src/Rest/DefinitionsController.php:129
+#: src/Rest/DefinitionsController.php:143
+msgid "Definition not found."
+msgstr ""
+
+#. translators: %s: identifier
+#: src/Content/DefinitionRepository.php:111
+#, php-format
+msgid "\"%s\" is already defined."
+msgstr ""
+
+#. translators: %s: identifier
+#: src/Content/DefinitionRepository.php:115
+#, php-format
+msgid "\"%s\" is registered in code and cannot be redefined here."
+msgstr ""
+
+#: src/Content/DefinitionRepository.php:134
+msgid "The definition could not be read back after saving."
+msgstr ""
+
+#. translators: %s: original title
+#. translators: %s: label
+#. translators: %s: group title
+#. translators: %s: original group title
+#: src/Content/DefinitionRepository.php:175
+#: src/ImportExport/Importer.php:285
+#: src/ImportExport/Importer.php:401
+#: src/ImportExport/Importer.php:455
+#: src/Storage/FieldGroupRepository.php:172
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#. translators: %s: setting label
+#. translators: %s: field label
+#: src/Content/Kinds/AbstractKind.php:99
+#: src/Content/Kinds/AbstractKind.php:104
+#: src/Fields/AbstractField.php:230
+#: src/Fields/Support/ContainerSupport.php:68
+#: src/Fields/Types/GoogleMapField.php:80
+#: src/Fields/Types/LinkField.php:61
+#, php-format
+msgid "%s is required."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:52
+#: src/Fields/Types/TextField.php:15
+#: src/Location/Rules/AttachmentRule.php:39
+msgid "Text"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:53
+#: src/Content/Kinds/OptionsPageKind.php:53
+msgid "Media"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:54
+msgid "Design"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:55
+msgid "Widgets"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:56
+msgid "Theme"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:57
+msgid "Embeds"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:64
+#: src/Content/Kinds/PostTypeKind.php:53
+#: assets/src/js/builder/components/ListView.js:82
+msgid "Title"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:65
+msgid "Block name"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:65
+msgid "Lowercase letters, numbers and dashes, for example \"hero\". The full name is namespace/name."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:66
+msgid "Namespace"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:67
+#: src/Content/Kinds/PostTypeKind.php:74
+#: src/Content/Kinds/TaxonomyKind.php:67
+#: assets/src/js/builder/components/EditorView.js:217
+msgid "Description"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:68
+msgid "Category"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:69
+msgid "Icon"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:69
+msgid "A Dashicons name without the \"dashicons-\" prefix, for example \"star-filled\"."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:70
+msgid "Keywords"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:70
+msgid "Comma separated search terms in the inserter."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:75
+msgid "Rendering"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:77
+msgid "Template"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:77
+msgid "A PHP file in your theme (or child theme), for example nsol-blocks/hero.php. Leave blank to use nsol-blocks/{block name}.php."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:78
+msgid "Editor mode"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:78
+msgid "Preview (fields in the sidebar)"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:78
+msgid "Edit (fields in the block)"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:78
+msgid "Auto (edit while selected)"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:79
+msgid "Allow inner blocks"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:79
+msgid "The template receives the inner blocks as $content."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:80
+msgid "Allowed inner blocks"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:80
+msgid "Comma separated block names such as core/paragraph. Blank allows all."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:81
+msgid "Context to receive"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:81
+msgid "Block context values passed to the template as $context, for example postId, postType."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:82
+msgid "Show a preview in the inserter"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:87
+#: src/Content/Kinds/PostTypeKind.php:95
+msgid "Supports"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:89
+msgid "Alignment"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:89
+msgid "Left"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:89
+msgid "Center"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:89
+msgid "Right"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:89
+msgid "Wide"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:89
+#: src/Fields/Types/GalleryField.php:44
+#: src/Fields/Types/ImageField.php:35
+#: src/Fields/Types/WysiwygField.php:37
+msgid "Full"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:90
+msgid "Allow more than one per post"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:91
+msgid "HTML anchor"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:92
+msgid "Additional CSS class"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:93
+msgid "Only available in"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:93
+msgid "Leave empty to allow in every post type."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:94
+msgid "Only inside these blocks"
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:102
+msgid "The block name must start with a letter and contain only lowercase letters, numbers and dashes."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:105
+msgid "The namespace must start with a letter and contain only lowercase letters, numbers and dashes."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:108
+msgid "The \"core\" namespace belongs to WordPress."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:112
+msgid "The template must be a relative path to a .php file (letters, numbers, dashes, dots and slashes), for example nsol-blocks/hero.php."
+msgstr ""
+
+#: src/Content/Kinds/BlockKind.php:115
+msgid "The icon must be a Dashicons name such as \"star-filled\"."
+msgstr ""
+
+#. translators: %s: block name
+#: src/Content/Kinds/BlockKind.php:121
+#, php-format
+msgid "\"%s\" is not a valid block name (use namespace/name)."
+msgstr ""
+
+#. translators: %s: context key
+#: src/Content/Kinds/BlockKind.php:128
+#, php-format
+msgid "\"%s\" is not a valid context key."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:34
+#: src/Location/Rules/OptionsPageRule.php:22
+msgid "Options Page"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:52
+msgid "Posts"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:54
+msgid "Pages"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:55
+#: src/Content/Kinds/PostTypeKind.php:57
+#: src/Location/Rules/CommentRule.php:36
+msgid "Comments"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:56
+#: src/Fields/Types/TaxonomyField.php:46
+msgid "Appearance"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:57
+msgid "Plugins"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:58
+msgid "Users"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:59
+msgid "Tools"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:67
+msgid "Menu slug"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:67
+msgid "Used in the page URL. Lowercase letters, numbers, dashes and underscores."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:68
+msgid "Page title"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:69
+msgid "Menu label"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:69
+msgid "Leave blank to use the page title."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:70
+msgid "Intro text"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:70
+msgid "Shown under the page title."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:71
+msgid "Saved message"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:71
+msgid "Leave blank for \"Options saved.\""
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:76
+#: src/Location/Rules/NavMenuItemRule.php:25
+#: src/Location/Rules/NavMenuRule.php:22
+#: src/Location/Rules/NavMenuRule.php:25
+msgid "Menu"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:78
+msgid "Parent menu"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:78
+msgid "Leave blank for a top level menu. Enter the slug of another options page to make this a sub page (nested section), or an admin menu such as options-general.php."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:79
+msgid "Redirect to the first sub page"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:79
+msgid "For a top level page that only groups its sub pages."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:80
+#: src/Content/Kinds/PostTypeKind.php:90
+msgid "Menu icon"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:80
+msgid "Top level pages only. A Dashicons class, an image URL or an inline base64 SVG."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:81
+#: src/Content/Kinds/PostTypeKind.php:89
+msgid "Menu position"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:82
+msgid "Required capability"
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:82
+msgid "Who can open and save this page, for example manage_options or edit_theme_options."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:90
+msgid "The menu slug may only contain lowercase letters, numbers, dashes and underscores."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:93
+msgid "Menu slugs starting with \"nsol-custom-fields\" are used by this plugin."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:99
+msgid "The capability may only contain letters, numbers and underscores."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:102
+msgid "The parent menu is not a valid menu slug."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:105
+msgid "A page cannot be its own parent."
+msgstr ""
+
+#: src/Content/Kinds/OptionsPageKind.php:108
+#: src/Content/Kinds/PostTypeKind.php:148
+msgid "The menu icon must be a Dashicons class, an http(s) URL or an inline base64 SVG."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:34
+#: src/Location/Rules/PostTypeRule.php:22
+msgid "Post Type"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:54
+msgid "Editor"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:55
+msgid "Featured Image"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:56
+msgid "Excerpt"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:58
+#: src/Location/Rules/CommentRule.php:38
+msgid "Trackbacks"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:59
+msgid "Revisions"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:60
+msgid "Author"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:61
+msgid "Page Attributes"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:63
+msgid "Post Formats"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:71
+msgid "Post type key"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:71
+msgid "Lowercase letters, numbers, dashes and underscores; at most 20 characters. It cannot be changed later without losing the link to existing content."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:72
+#: src/Content/Kinds/TaxonomyKind.php:65
+msgid "Plural label"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:73
+#: src/Content/Kinds/TaxonomyKind.php:66
+msgid "Singular label"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:75
+#: src/Content/Kinds/TaxonomyKind.php:76
+msgid "Public"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:75
+msgid "Visible on the front end and in the admin."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:76
+#: src/Content/Kinds/TaxonomyKind.php:77
+msgid "Publicly queryable"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:77
+msgid "Exclude from search"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:78
+msgid "Hierarchical (like pages)"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:79
+#: src/Content/Kinds/TaxonomyKind.php:78
+msgid "Show in the admin"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:80
+#: src/Content/Kinds/TaxonomyKind.php:81
+msgid "Show in REST API (needed for the block editor)"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:81
+#: src/Content/Kinds/TaxonomyKind.php:82
+msgid "REST base"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:81
+#: src/Content/Kinds/PostTypeKind.php:108
+#: src/Content/Kinds/TaxonomyKind.php:93
+msgid "Leave blank to use the key."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:86
+msgid "Admin menu"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:88
+#: src/Content/Kinds/TaxonomyKind.php:79
+msgid "Show in the admin menu"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:89
+msgid "For example 5 (below Posts), 20 (below Pages). Leave blank for the default."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:90
+msgid "A Dashicons class (dashicons-book), an image URL or an inline base64 SVG."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:97
+msgid "Editor features"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:103
+msgid "Archive and URLs"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:105
+msgid "Archive"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:105
+msgid "No archive"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:105
+msgid "Archive at the post type slug"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:105
+msgid "Archive at a custom slug"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:106
+msgid "Archive slug"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:107
+#: src/Content/Kinds/TaxonomyKind.php:92
+msgid "Pretty permalinks"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:108
+#: src/Content/Kinds/TaxonomyKind.php:93
+msgid "Permalink slug"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:109
+#: src/Content/Kinds/TaxonomyKind.php:94
+msgid "Prepend the front base of the permalink structure"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:110
+msgid "Feeds"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:111
+msgid "Pagination"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:116
+msgid "Capabilities"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:118
+msgid "Capability type"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:118
+msgid "\"post\" or \"page\" reuse those roles' permissions; a new name (for example \"book\") creates book-specific capabilities you assign to roles yourself."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:119
+msgid "Map meta capabilities"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:120
+msgid "Can be exported"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:121
+msgid "Delete content when its author is deleted"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:126
+#: src/Content/Kinds/TaxonomyKind.php:100
+msgid "Labels"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:128
+#: src/Content/Kinds/TaxonomyKind.php:102
+msgid "Custom labels"
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:128
+#: src/Content/Kinds/TaxonomyKind.php:102
+msgid "Anything left blank is generated from the singular and plural labels."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:137
+msgid "The post type key must be 1 to 20 characters: lowercase letters, numbers, dashes and underscores."
+msgstr ""
+
+#. translators: %s: post type key
+#. translators: %s: taxonomy key
+#: src/Content/Kinds/PostTypeKind.php:141
+#: src/Content/Kinds/TaxonomyKind.php:115
+#, php-format
+msgid "\"%s\" is reserved by WordPress or this plugin. Choose another key."
+msgstr ""
+
+#. translators: %s: post type key
+#: src/Content/Kinds/PostTypeKind.php:145
+#, php-format
+msgid "A post type \"%s\" is already registered by WordPress or another plugin."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:151
+msgid "Enter the archive slug, or choose another archive option."
+msgstr ""
+
+#: src/Content/Kinds/PostTypeKind.php:154
+msgid "The capability type may only contain letters, numbers and underscores."
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:64
+msgid "Taxonomy key"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:64
+msgid "Lowercase letters, numbers, dashes and underscores; at most 32 characters."
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:68
+msgid "Used by"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:69
+msgid "Hierarchical (like categories)"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:74
+msgid "Visibility"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:80
+msgid "Available in navigation menus"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:83
+msgid "Show a column in post lists"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:84
+msgid "Show in quick edit"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:85
+msgid "Allow in tag cloud widgets"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:90
+msgid "URLs"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:95
+msgid "Include parent terms in the URL"
+msgstr ""
+
+#: src/Content/Kinds/TaxonomyKind.php:111
+msgid "The taxonomy key must be 1 to 32 characters: lowercase letters, numbers, dashes and underscores."
+msgstr ""
+
+#. translators: %s: taxonomy key
+#: src/Content/Kinds/TaxonomyKind.php:119
+#, php-format
+msgid "A taxonomy \"%s\" is already registered by WordPress or another plugin."
+msgstr ""
+
+#: src/Content/LocalRegistry.php:32
+#: assets/src/js/definitions/App.js:23
+msgid "Unknown definition type."
+msgstr ""
+
+#: src/Content/OptionsPages.php:108
+msgid "Options saved."
+msgstr ""
+
+#: src/Content/OptionsPages.php:111
+msgid "Some options were not saved:"
+msgstr ""
+
+#: src/Content/OptionsPages.php:121
+msgid "No field groups are assigned to this page yet."
+msgstr ""
+
+#. translators: %s: options page slug
+#: src/Content/OptionsPages.php:124
+#, php-format
+msgid "Create a field group whose location is \"Options Page is equal to %s\"."
+msgstr ""
+
+#: src/Content/OptionsPages.php:145
+msgid "Unknown options page."
+msgstr ""
+
+#: src/Content/OptionsPages.php:148
+msgid "You do not have permission to save this page."
+msgstr ""
+
+#: src/Content/PostTypeRegistrar.php:104
+#: assets/src/js/builder/components/ListView.js:60
+#: assets/src/js/definitions/components/ListView.js:44
+msgid "Add New"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/PostTypeRegistrar.php:106
+#: src/Content/TaxonomyRegistrar.php:99
+#, php-format
+msgid "Add New %s"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/PostTypeRegistrar.php:108
+#: src/Content/TaxonomyRegistrar.php:93
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/PostTypeRegistrar.php:110
+#, php-format
+msgid "New %s"
+msgstr ""
+
+#. translators: %s: singular name
+#. translators: %s: plural name
+#: src/Content/PostTypeRegistrar.php:112
+#: src/Content/PostTypeRegistrar.php:114
+#: src/Content/TaxonomyRegistrar.php:95
+#, php-format
+msgid "View %s"
+msgstr ""
+
+#. translators: %s: plural name
+#: src/Content/PostTypeRegistrar.php:116
+#: src/Content/TaxonomyRegistrar.php:83
+#, php-format
+msgid "Search %s"
+msgstr ""
+
+#. translators: %s: plural name, lower case
+#: src/Content/PostTypeRegistrar.php:118
+#: src/Content/TaxonomyRegistrar.php:109
+#, php-format
+msgid "No %s found."
+msgstr ""
+
+#. translators: %s: plural name, lower case
+#: src/Content/PostTypeRegistrar.php:120
+#, php-format
+msgid "No %s found in the Trash."
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/PostTypeRegistrar.php:122
+#: src/Content/TaxonomyRegistrar.php:91
+#, php-format
+msgid "Parent %s:"
+msgstr ""
+
+#. translators: %s: plural name
+#: src/Content/PostTypeRegistrar.php:124
+#: src/Content/TaxonomyRegistrar.php:87
+#, php-format
+msgid "All %s"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/PostTypeRegistrar.php:126
+#, php-format
+msgid "%s Archives"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/PostTypeRegistrar.php:128
+#, php-format
+msgid "%s Attributes"
+msgstr ""
+
+#. translators: %s: singular name, lower case
+#: src/Content/PostTypeRegistrar.php:130
+#, php-format
+msgid "Insert into %s"
+msgstr ""
+
+#. translators: %s: singular name, lower case
+#: src/Content/PostTypeRegistrar.php:132
+#, php-format
+msgid "Uploaded to this %s"
+msgstr ""
+
+#: src/Content/PostTypeRegistrar.php:133
+msgid "Featured image"
+msgstr ""
+
+#: src/Content/PostTypeRegistrar.php:134
+msgid "Set featured image"
+msgstr ""
+
+#: src/Content/PostTypeRegistrar.php:135
+msgid "Remove featured image"
+msgstr ""
+
+#: src/Content/PostTypeRegistrar.php:136
+msgid "Use as featured image"
+msgstr ""
+
+#. translators: %s: plural name, lower case
+#: src/Content/PostTypeRegistrar.php:138
+#, php-format
+msgid "Filter %s list"
+msgstr ""
+
+#. translators: %s: plural name
+#: src/Content/PostTypeRegistrar.php:140
+#: src/Content/TaxonomyRegistrar.php:115
+#, php-format
+msgid "%s list navigation"
+msgstr ""
+
+#. translators: %s: plural name
+#: src/Content/PostTypeRegistrar.php:142
+#: src/Content/TaxonomyRegistrar.php:117
+#, php-format
+msgid "%s list"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/PostTypeRegistrar.php:144
+#, php-format
+msgid "%s published."
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/PostTypeRegistrar.php:146
+#, php-format
+msgid "%s updated."
+msgstr ""
+
+#. translators: %s: plural name
+#: src/Content/TaxonomyRegistrar.php:85
+#, php-format
+msgid "Popular %s"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/TaxonomyRegistrar.php:89
+#, php-format
+msgid "Parent %s"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/TaxonomyRegistrar.php:97
+#, php-format
+msgid "Update %s"
+msgstr ""
+
+#. translators: %s: singular name
+#: src/Content/TaxonomyRegistrar.php:101
+#, php-format
+msgid "New %s Name"
+msgstr ""
+
+#. translators: %s: plural name, lower case
+#: src/Content/TaxonomyRegistrar.php:103
+#, php-format
+msgid "Separate %s with commas"
+msgstr ""
+
+#. translators: %s: plural name, lower case
+#: src/Content/TaxonomyRegistrar.php:105
+#, php-format
+msgid "Add or remove %s"
+msgstr ""
+
+#. translators: %s: plural name, lower case
+#: src/Content/TaxonomyRegistrar.php:107
+#, php-format
+msgid "Choose from the most used %s"
+msgstr ""
+
+#. translators: %s: plural name, lower case
+#: src/Content/TaxonomyRegistrar.php:111
+#, php-format
+msgid "No %s"
+msgstr ""
+
+#. translators: %s: plural name, lower case
+#: src/Content/TaxonomyRegistrar.php:113
+#, php-format
+msgid "Filter by %s"
+msgstr ""
+
+#. translators: %s: plural name
+#: src/Content/TaxonomyRegistrar.php:119
+#, php-format
+msgid "Most Used %s"
+msgstr ""
+
+#. translators: %s: plural name
+#: src/Content/TaxonomyRegistrar.php:121
+#, php-format
+msgid "&larr; Go to %s"
+msgstr ""
+
+#: src/Fields/ChoiceFieldBase.php:33
+msgid "Choices"
+msgstr ""
+
+#: src/Fields/ChoiceFieldBase.php:36
+msgid "One choice per line. Use \"value : Label\" to set the value and the label separately."
+msgstr ""
+
+#: src/Fields/ChoiceFieldBase.php:43
+#: src/Fields/MediaFieldBase.php:46
+#: src/Fields/PostSelectBase.php:68
+#: src/Fields/Types/ColorPickerField.php:34
+#: src/Fields/Types/GalleryField.php:61
+#: src/Fields/Types/LinkField.php:33
+#: src/Fields/Types/TaxonomyField.php:61
+#: src/Fields/Types/UserField.php:51
+msgid "Return value"
+msgstr ""
+
+#: src/Fields/ChoiceFieldBase.php:47
+#: assets/src/js/builder/components/ConditionalEditor.js:80
+#: assets/src/js/builder/components/LocationEditor.js:56
+msgid "Value"
+msgstr ""
+
+#: src/Fields/ChoiceFieldBase.php:48
+msgid "Label"
+msgstr ""
+
+#: src/Fields/ChoiceFieldBase.php:49
+msgid "Both (array)"
+msgstr ""
+
+#. translators: 1: field label, 2: submitted value
+#: src/Fields/ChoiceFieldBase.php:114
+#, php-format
+msgid "%1$s: \"%2$s\" is not an available choice."
+msgstr ""
+
+#: src/Fields/ConditionalLogic.php:47
+msgid "A conditional logic rule must reference a field."
+msgstr ""
+
+#: src/Fields/ConditionalLogic.php:50
+msgid "Invalid conditional logic operator."
+msgstr ""
+
+#: src/Fields/ConditionalLogic.php:54
+msgid "A conditional logic pattern is not a valid regular expression."
+msgstr ""
+
+#: src/Fields/DateFieldBase.php:38
+msgid "Storage format"
+msgstr ""
+
+#: src/Fields/DateFieldBase.php:38
+msgid "How the value is saved in the database."
+msgstr ""
+
+#: src/Fields/DateFieldBase.php:39
+msgid "Return format"
+msgstr ""
+
+#: src/Fields/DateFieldBase.php:39
+msgid "A PHP date format, for example d/m/Y. The picker itself follows the visitor's browser locale."
+msgstr ""
+
+#: src/Fields/DateFieldBase.php:40
+msgid "Earliest allowed"
+msgstr ""
+
+#: src/Fields/DateFieldBase.php:41
+msgid "Latest allowed"
+msgstr ""
+
+#. translators: %s: example value
+#: src/Fields/DateFieldBase.php:48
+#, php-format
+msgid "Optional. Format: %s"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/DateFieldBase.php:103
+#, php-format
+msgid "%s is not a valid value."
+msgstr ""
+
+#. translators: 1: field label, 2: earliest value
+#: src/Fields/DateFieldBase.php:109
+#, php-format
+msgid "%1$s must not be before %2$s."
+msgstr ""
+
+#. translators: 1: field label, 2: latest value
+#: src/Fields/DateFieldBase.php:113
+#, php-format
+msgid "%1$s must not be after %2$s."
+msgstr ""
+
+#: src/Fields/FieldValidator.php:71
+#: src/Fields/Support/ContainerSupport.php:77
+msgid "Invalid value."
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:37
+#: src/Fields/Types/GalleryField.php:75
+msgid "Allowed file types"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:37
+msgid "Comma separated extensions, for example jpg, png. Leave blank to allow all."
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:38
+#: src/Fields/Types/GalleryField.php:76
+msgid "Minimum file size (MB)"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:39
+#: src/Fields/Types/GalleryField.php:77
+msgid "Maximum file size (MB)"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:50
+msgid "Array"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:51
+#: src/Fields/Types/LinkField.php:79
+#: src/Fields/Types/UrlField.php:15
+msgid "URL"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:52
+msgid "ID"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/MediaFieldBase.php:76
+#, php-format
+msgid "%s refers to a file that no longer exists."
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:106
+msgid "Use this image"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:106
+msgid "Use this file"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:111
+#: assets/src/js/fields/media.js:41
+msgid "Replace image"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:111
+#: assets/src/js/fields/media.js:79
+msgid "Add image"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:111
+#: assets/src/js/fields/media.js:41
+msgid "Replace file"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:111
+#: assets/src/js/fields/media.js:79
+msgid "Add file"
+msgstr ""
+
+#: src/Fields/MediaFieldBase.php:112
+#: src/Fields/Support/PickerRenderer.php:63
+#: src/Fields/Support/RowsRenderer.php:54
+#: assets/src/js/builder/components/ConditionalEditor.js:93
+#: assets/src/js/builder/components/LocationEditor.js:73
+#: assets/src/js/fields/picker.js:251
+msgid "Remove"
+msgstr ""
+
+#: src/Fields/PostSelectBase.php:62
+msgid "Filter by post type"
+msgstr ""
+
+#: src/Fields/PostSelectBase.php:62
+msgid "Leave empty to allow all."
+msgstr ""
+
+#: src/Fields/PostSelectBase.php:63
+msgid "Filter by taxonomy term"
+msgstr ""
+
+#: src/Fields/PostSelectBase.php:64
+msgid "Filter by post status"
+msgstr ""
+
+#: src/Fields/PostSelectBase.php:64
+msgid "Leave empty to allow all statuses except trash."
+msgstr ""
+
+#. translators: 1: field label, 2: minimum number of posts
+#: src/Fields/PostSelectBase.php:130
+#, php-format
+msgid "%1$s needs at least %2$d selected."
+msgstr ""
+
+#. translators: 1: field label, 2: maximum number of posts
+#: src/Fields/PostSelectBase.php:134
+#, php-format
+msgid "%1$s allows at most %2$d selected."
+msgstr ""
+
+#. translators: 1: field label, 2: post ID
+#: src/Fields/PostSelectBase.php:142
+#, php-format
+msgid "%1$s: post %2$d is not available."
+msgstr ""
+
+#: src/Fields/PostSelectBase.php:150
+#: src/Location/Rules/PostIdRule.php:40
+#: src/Storage/Stats.php:67
+#: assets/src/js/builder/components/ListView.js:101
+msgid "(no title)"
+msgstr ""
+
+#: src/Fields/PostSelectBase.php:172
+msgid "Search posts…"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Support/AttachmentRules.php:42
+#, php-format
+msgid "%s must be an image."
+msgstr ""
+
+#. translators: 1: field label, 2: allowed extensions
+#: src/Fields/Support/AttachmentRules.php:48
+#, php-format
+msgid "%1$s must be one of these file types: %2$s."
+msgstr ""
+
+#. translators: 1: field label, 2: size in MB
+#: src/Fields/Support/AttachmentRules.php:56
+#, php-format
+msgid "%1$s must be at least %2$s MB."
+msgstr ""
+
+#. translators: 1: field label, 2: size in MB
+#: src/Fields/Support/AttachmentRules.php:60
+#, php-format
+msgid "%1$s must be at most %2$s MB."
+msgstr ""
+
+#. translators: 1: field label, 2: setting name, 3: limit in pixels
+#: src/Fields/Support/AttachmentRules.php:72
+#, php-format
+msgid "%1$s image %2$s must be %3$d px."
+msgstr ""
+
+#: src/Fields/Support/PickerRenderer.php:69
+#: assets/src/js/migration/components/Picker.js:42
+msgid "Search…"
+msgstr ""
+
+#: src/Fields/Support/PickerRenderer.php:70
+#: assets/src/js/migration/components/Picker.js:41
+msgid "Search"
+msgstr ""
+
+#. translators: %s: item label
+#: src/Fields/Support/PickerRenderer.php:83
+#, php-format
+msgid "Remove %s"
+msgstr ""
+
+#: src/Fields/Support/RowsRenderer.php:45
+#: assets/src/js/builder/components/FieldRow.js:82
+#: assets/src/js/builder/components/LayoutsEditor.js:37
+#: assets/src/js/builder/components/ListView.js:93
+msgid "Drag to reorder"
+msgstr ""
+
+#: src/Fields/Support/RowsRenderer.php:51
+msgid "Move row up"
+msgstr ""
+
+#: src/Fields/Support/RowsRenderer.php:52
+msgid "Move row down"
+msgstr ""
+
+#: src/Fields/Support/RowsRenderer.php:53
+#: assets/src/js/builder/components/FieldRow.js:100
+#: assets/src/js/builder/components/LayoutsEditor.js:59
+#: assets/src/js/builder/components/ListView.js:122
+#: assets/src/js/definitions/components/ListView.js:107
+msgid "Duplicate"
+msgstr ""
+
+#: src/Fields/TextLikeField.php:19
+#: src/Fields/Types/NumberField.php:27
+#: src/Fields/Types/RangeField.php:31
+#: src/Fields/Types/TextField.php:25
+msgid "Prepend"
+msgstr ""
+
+#: src/Fields/TextLikeField.php:20
+#: src/Fields/Types/NumberField.php:28
+#: src/Fields/Types/RangeField.php:32
+#: src/Fields/Types/TextField.php:26
+msgid "Append"
+msgstr ""
+
+#: src/Fields/Types/AccordionField.php:19
+msgid "Accordion"
+msgstr ""
+
+#: src/Fields/Types/AccordionField.php:48
+msgid "Open by default"
+msgstr ""
+
+#: src/Fields/Types/AccordionField.php:49
+msgid "Allow other accordions to stay open"
+msgstr ""
+
+#: src/Fields/Types/AccordionField.php:50
+msgid "Endpoint (closes the previous accordion)"
+msgstr ""
+
+#: src/Fields/Types/ButtonGroupField.php:16
+msgid "Button Group"
+msgstr ""
+
+#: src/Fields/Types/CheckboxField.php:15
+msgid "Checkbox"
+msgstr ""
+
+#: src/Fields/Types/CheckboxField.php:30
+#: src/Fields/Types/GroupField.php:47
+#: src/Fields/Types/RadioField.php:31
+#: src/Fields/Types/RepeaterField.php:50
+#: assets/src/js/builder/components/TypePicker.js:9
+msgid "Layout"
+msgstr ""
+
+#: src/Fields/Types/CheckboxField.php:34
+#: src/Fields/Types/RadioField.php:35
+msgid "Vertical"
+msgstr ""
+
+#: src/Fields/Types/CheckboxField.php:35
+#: src/Fields/Types/RadioField.php:36
+msgid "Horizontal"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:22
+msgid "Clone"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:47
+msgid "Fields or groups to clone"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:47
+msgid "Choose whole field groups, or individual fields."
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:50
+#: assets/src/js/builder/components/LayoutsEditor.js:87
+msgid "Display"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:54
+msgid "Seamless: the cloned fields appear in place of this field"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:55
+msgid "Group: the cloned fields are displayed as a group"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:60
+msgid "Layout (group display)"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:65
+#: src/Fields/Types/GroupField.php:52
+#: assets/src/js/builder/components/LayoutsEditor.js:90
+msgid "Table"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:66
+#: src/Fields/Types/GroupField.php:53
+#: assets/src/js/builder/components/LayoutsEditor.js:91
+msgid "Row"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:69
+msgid "Prefix cloned field names with this field's name (seamless)"
+msgstr ""
+
+#: src/Fields/Types/CloneField.php:70
+msgid "Prefix cloned field labels with this field's label"
+msgstr ""
+
+#. translators: %s: field group title
+#: src/Fields/Types/CloneField.php:86
+#, php-format
+msgid "Group: %s"
+msgstr ""
+
+#: src/Fields/Types/ColorPickerField.php:15
+msgid "Color Picker"
+msgstr ""
+
+#: src/Fields/Types/ColorPickerField.php:38
+msgid "Hex string"
+msgstr ""
+
+#: src/Fields/Types/ColorPickerField.php:39
+msgid "RGB array"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/ColorPickerField.php:70
+#, php-format
+msgid "%s must be a hex colour such as #1a2b3c."
+msgstr ""
+
+#: src/Fields/Types/DatePickerField.php:15
+msgid "Date Picker"
+msgstr ""
+
+#: src/Fields/Types/DatePickerField.php:36
+msgid "YYYYMMDD (compatible with ACF)"
+msgstr ""
+
+#: src/Fields/Types/DatePickerField.php:37
+msgid "YYYY-MM-DD"
+msgstr ""
+
+#: src/Fields/Types/DatePickerField.php:38
+msgid "Unix timestamp (midnight UTC)"
+msgstr ""
+
+#: src/Fields/Types/DateTimePickerField.php:15
+msgid "Date Time Picker"
+msgstr ""
+
+#: src/Fields/Types/DateTimePickerField.php:36
+msgid "YYYY-MM-DD HH:MM:SS (site time zone)"
+msgstr ""
+
+#: src/Fields/Types/DateTimePickerField.php:37
+msgid "Unix timestamp"
+msgstr ""
+
+#: src/Fields/Types/EmailField.php:15
+msgid "Email"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/EmailField.php:43
+#, php-format
+msgid "%s must be a valid email address."
+msgstr ""
+
+#: src/Fields/Types/FileField.php:15
+msgid "File"
+msgstr ""
+
+#: src/Fields/Types/FlexibleContentField.php:23
+msgid "Flexible Content"
+msgstr ""
+
+#: src/Fields/Types/FlexibleContentField.php:52
+msgid "Minimum layouts"
+msgstr ""
+
+#: src/Fields/Types/FlexibleContentField.php:53
+msgid "Maximum layouts"
+msgstr ""
+
+#: src/Fields/Types/FlexibleContentField.php:53
+#: src/Fields/Types/GalleryField.php:48
+#: src/Fields/Types/RepeaterField.php:47
+#: src/Fields/Types/TextareaField.php:25
+#: src/Fields/Types/TextField.php:24
+msgid "Leave blank for no limit."
+msgstr ""
+
+#: src/Fields/Types/FlexibleContentField.php:54
+#: src/Fields/Types/RepeaterField.php:59
+msgid "Add button label"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/FlexibleContentField.php:100
+#, php-format
+msgid "%s needs at least one layout."
+msgstr ""
+
+#. translators: 1: field label, 2: minimum
+#: src/Fields/Types/FlexibleContentField.php:104
+#, php-format
+msgid "%1$s needs at least %2$d layout."
+msgid_plural "%1$s needs at least %2$d layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: field label, 2: maximum
+#: src/Fields/Types/FlexibleContentField.php:108
+#, php-format
+msgid "%1$s allows at most %2$d layout."
+msgid_plural "%1$s allows at most %2$d layouts."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: field label, 2: row number, 3: layout label, 4: message
+#: src/Fields/Types/FlexibleContentField.php:121
+#, php-format
+msgid "%1$s, row %2$d (%3$s): %4$s"
+msgstr ""
+
+#. translators: 1: layout label, 2: maximum
+#: src/Fields/Types/FlexibleContentField.php:130
+#, php-format
+msgid "The \"%1$s\" layout can be used at most %2$d times."
+msgstr ""
+
+#. translators: 1: layout label, 2: minimum
+#: src/Fields/Types/FlexibleContentField.php:134
+#, php-format
+msgid "The \"%1$s\" layout must be used at least %2$d times."
+msgstr ""
+
+#: src/Fields/Types/FlexibleContentField.php:191
+#: src/Fields/Types/RepeaterField.php:164
+msgid "Add Row"
+msgstr ""
+
+#: src/Fields/Types/FlexibleContentField.php:199
+msgid "This field has no layouts yet. Add layouts in the field group."
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:20
+msgid "Gallery"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:47
+msgid "Minimum images"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:48
+msgid "Maximum images"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:51
+msgid "Add new images to the"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:55
+msgid "End"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:56
+msgid "Beginning"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:65
+msgid "Array of images"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:66
+msgid "Array of URLs"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:67
+msgid "Array of IDs"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:70
+msgid "Thumbnail size"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:71
+#: src/Fields/Types/ImageField.php:41
+msgid "Minimum width (px)"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:72
+#: src/Fields/Types/ImageField.php:42
+msgid "Maximum width (px)"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:73
+#: src/Fields/Types/ImageField.php:43
+msgid "Minimum height (px)"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:74
+#: src/Fields/Types/ImageField.php:44
+msgid "Maximum height (px)"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:75
+msgid "Comma separated extensions, for example jpg, png."
+msgstr ""
+
+#. translators: 1: field label, 2: minimum images
+#: src/Fields/Types/GalleryField.php:126
+#, php-format
+msgid "%1$s needs at least %2$d image."
+msgid_plural "%1$s needs at least %2$d images."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: field label, 2: maximum images
+#: src/Fields/Types/GalleryField.php:130
+#, php-format
+msgid "%1$s allows at most %2$d image."
+msgid_plural "%1$s allows at most %2$d images."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: field label, 2: attachment ID
+#: src/Fields/Types/GalleryField.php:135
+#, php-format
+msgid "%1$s: file %2$d no longer exists."
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:172
+#: assets/src/js/fields/gallery.js:94
+msgid "Remove image"
+msgstr ""
+
+#: src/Fields/Types/GalleryField.php:176
+msgid "Add images"
+msgstr ""
+
+#: src/Fields/Types/GoogleMapField.php:19
+msgid "Google Map"
+msgstr ""
+
+#: src/Fields/Types/GoogleMapField.php:40
+msgid "Center latitude"
+msgstr ""
+
+#: src/Fields/Types/GoogleMapField.php:41
+msgid "Center longitude"
+msgstr ""
+
+#: src/Fields/Types/GoogleMapField.php:42
+msgid "Zoom"
+msgstr ""
+
+#: src/Fields/Types/GoogleMapField.php:43
+msgid "Map height (px)"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/GoogleMapField.php:90
+#, php-format
+msgid "%s needs a latitude between -90 and 90 and a longitude between -180 and 180."
+msgstr ""
+
+#: src/Fields/Types/GoogleMapField.php:110
+msgid "Address"
+msgstr ""
+
+#: src/Fields/Types/GoogleMapField.php:112
+msgid "Latitude"
+msgstr ""
+
+#: src/Fields/Types/GoogleMapField.php:113
+msgid "Longitude"
+msgstr ""
+
+#: src/Fields/Types/GroupField.php:20
+#: assets/src/js/migration/components/PreviewStep.js:70
+#: assets/src/js/migration/components/ReportView.js:71
+msgid "Group"
+msgstr ""
+
+#: src/Fields/Types/ImageField.php:15
+msgid "Image"
+msgstr ""
+
+#: src/Fields/Types/ImageField.php:40
+msgid "Preview size"
+msgstr ""
+
+#: src/Fields/Types/LinkField.php:18
+msgid "Link"
+msgstr ""
+
+#: src/Fields/Types/LinkField.php:37
+msgid "Link array"
+msgstr ""
+
+#: src/Fields/Types/LinkField.php:38
+msgid "Link URL"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/LinkField.php:65
+#, php-format
+msgid "%s must contain a valid URL."
+msgstr ""
+
+#: src/Fields/Types/LinkField.php:80
+msgid "Link text"
+msgstr ""
+
+#: src/Fields/Types/LinkField.php:81
+msgid "Open in a new tab"
+msgstr ""
+
+#: src/Fields/Types/MessageField.php:39
+msgid "Basic HTML such as links and bold text is allowed."
+msgstr ""
+
+#: src/Fields/Types/MessageField.php:42
+#: src/Fields/Types/TextareaField.php:28
+msgid "New lines"
+msgstr ""
+
+#: src/Fields/Types/MessageField.php:46
+#: src/Fields/Types/TextareaField.php:33
+msgid "Automatically add paragraphs"
+msgstr ""
+
+#: src/Fields/Types/MessageField.php:47
+#: src/Fields/Types/TextareaField.php:34
+msgid "Automatically add <br>"
+msgstr ""
+
+#: src/Fields/Types/MessageField.php:48
+#: src/Fields/Types/TextareaField.php:32
+msgid "No formatting"
+msgstr ""
+
+#: src/Fields/Types/MessageField.php:51
+msgid "Escape HTML (show tags as text)"
+msgstr ""
+
+#: src/Fields/Types/NumberField.php:15
+msgid "Number"
+msgstr ""
+
+#: src/Fields/Types/NumberField.php:24
+#: src/Fields/Types/RangeField.php:28
+msgid "Minimum value"
+msgstr ""
+
+#: src/Fields/Types/NumberField.php:25
+#: src/Fields/Types/RangeField.php:29
+msgid "Maximum value"
+msgstr ""
+
+#: src/Fields/Types/NumberField.php:26
+#: src/Fields/Types/RangeField.php:30
+msgid "Step size"
+msgstr ""
+
+#: src/Fields/Types/NumberField.php:26
+msgid "Leave blank for any value."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/NumberField.php:50
+#, php-format
+msgid "%s must be a number."
+msgstr ""
+
+#. translators: 1: field label, 2: minimum
+#: src/Fields/Types/NumberField.php:54
+#, php-format
+msgid "%1$s must be at least %2$s."
+msgstr ""
+
+#. translators: 1: field label, 2: maximum
+#: src/Fields/Types/NumberField.php:58
+#, php-format
+msgid "%1$s must be at most %2$s."
+msgstr ""
+
+#: src/Fields/Types/OembedField.php:18
+msgid "oEmbed"
+msgstr ""
+
+#: src/Fields/Types/OembedField.php:39
+msgid "Embed width"
+msgstr ""
+
+#: src/Fields/Types/OembedField.php:39
+msgid "Leave blank to use the provider default."
+msgstr ""
+
+#: src/Fields/Types/OembedField.php:40
+msgid "Embed height"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/OembedField.php:60
+#, php-format
+msgid "%s must be a valid http or https URL."
+msgstr ""
+
+#: src/Fields/Types/PageLinkField.php:18
+msgid "Page Link"
+msgstr ""
+
+#: src/Fields/Types/PageLinkField.php:39
+msgid "Permalink"
+msgstr ""
+
+#: src/Fields/Types/PageLinkField.php:40
+#: src/Fields/Types/PostObjectField.php:33
+#: src/Location/Rules/PostIdRule.php:22
+msgid "Post ID"
+msgstr ""
+
+#: src/Fields/Types/PageLinkField.php:46
+#: src/Fields/Types/PostObjectField.php:39
+#: src/Fields/Types/SelectField.php:33
+#: src/Fields/Types/UserField.php:48
+msgid "Select multiple values"
+msgstr ""
+
+#: src/Fields/Types/PasswordField.php:19
+msgid "Password"
+msgstr ""
+
+#: src/Fields/Types/PostObjectField.php:15
+msgid "Post Object"
+msgstr ""
+
+#: src/Fields/Types/PostObjectField.php:32
+msgid "Post object"
+msgstr ""
+
+#: src/Fields/Types/RadioField.php:15
+msgid "Radio Button"
+msgstr ""
+
+#: src/Fields/Types/RadioField.php:28
+#: src/Fields/Types/SelectField.php:34
+msgid "Allow no selection"
+msgstr ""
+
+#: src/Fields/Types/RadioField.php:57
+#: src/Fields/Types/TaxonomyField.php:192
+msgid "None"
+msgstr ""
+
+#: src/Fields/Types/RangeField.php:15
+msgid "Range"
+msgstr ""
+
+#. translators: 1: field label, 2: minimum, 3: maximum
+#: src/Fields/Types/RangeField.php:70
+#, php-format
+msgid "%1$s must be between %2$s and %3$s."
+msgstr ""
+
+#: src/Fields/Types/RelationshipField.php:18
+msgid "Relationship"
+msgstr ""
+
+#: src/Fields/Types/RelationshipField.php:35
+msgid "Post objects"
+msgstr ""
+
+#: src/Fields/Types/RelationshipField.php:36
+msgid "Post IDs"
+msgstr ""
+
+#: src/Fields/Types/RelationshipField.php:42
+msgid "Minimum posts"
+msgstr ""
+
+#: src/Fields/Types/RelationshipField.php:43
+msgid "Maximum posts"
+msgstr ""
+
+#: src/Fields/Types/RepeaterField.php:21
+msgid "Repeater"
+msgstr ""
+
+#: src/Fields/Types/RepeaterField.php:46
+msgid "Minimum rows"
+msgstr ""
+
+#: src/Fields/Types/RepeaterField.php:47
+msgid "Maximum rows"
+msgstr ""
+
+#: src/Fields/Types/RepeaterField.php:54
+msgid "Block (stacked)"
+msgstr ""
+
+#: src/Fields/Types/RepeaterField.php:55
+msgid "Table (columns)"
+msgstr ""
+
+#: src/Fields/Types/RepeaterField.php:56
+msgid "Row (labels beside fields)"
+msgstr ""
+
+#: src/Fields/Types/RepeaterField.php:60
+msgid "Collapsed row title"
+msgstr ""
+
+#: src/Fields/Types/RepeaterField.php:60
+msgid "The sub field whose value is shown when a row is collapsed. Defaults to the first text field."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/RepeaterField.php:105
+#, php-format
+msgid "%s needs at least one row."
+msgstr ""
+
+#. translators: 1: field label, 2: minimum rows
+#: src/Fields/Types/RepeaterField.php:109
+#, php-format
+msgid "%1$s needs at least %2$d row."
+msgid_plural "%1$s needs at least %2$d rows."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: field label, 2: maximum rows
+#: src/Fields/Types/RepeaterField.php:113
+#, php-format
+msgid "%1$s allows at most %2$d row."
+msgid_plural "%1$s allows at most %2$d rows."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: field label, 2: row number, 3: message
+#: src/Fields/Types/RepeaterField.php:120
+#, php-format
+msgid "%1$s, row %2$d: %3$s"
+msgstr ""
+
+#: src/Fields/Types/SelectField.php:16
+#: src/Fields/Types/TaxonomyField.php:53
+msgid "Select"
+msgstr ""
+
+#: src/Fields/Types/SelectField.php:35
+msgid "Searchable dropdown"
+msgstr ""
+
+#: src/Fields/Types/SelectField.php:77
+#: src/Fields/Types/TaxonomyField.php:176
+#: assets/src/js/builder/components/LocationEditor.js:61
+msgid "— Select —"
+msgstr ""
+
+#: src/Fields/Types/TabField.php:19
+msgid "Tab"
+msgstr ""
+
+#: src/Fields/Types/TabField.php:50
+msgid "Placement"
+msgstr ""
+
+#: src/Fields/Types/TabField.php:54
+#: assets/src/js/builder/components/EditorView.js:184
+msgid "Top aligned"
+msgstr ""
+
+#: src/Fields/Types/TabField.php:55
+#: assets/src/js/builder/components/EditorView.js:185
+msgid "Left aligned"
+msgstr ""
+
+#: src/Fields/Types/TabField.php:58
+msgid "Start a new group of tabs here"
+msgstr ""
+
+#: src/Fields/Types/TaxonomyField.php:50
+msgid "Checkboxes"
+msgstr ""
+
+#: src/Fields/Types/TaxonomyField.php:51
+msgid "Multi select"
+msgstr ""
+
+#: src/Fields/Types/TaxonomyField.php:52
+msgid "Radio buttons"
+msgstr ""
+
+#: src/Fields/Types/TaxonomyField.php:56
+msgid "Allow no selection (radio and select)"
+msgstr ""
+
+#: src/Fields/Types/TaxonomyField.php:57
+msgid "Also assign the selected terms to the post"
+msgstr ""
+
+#: src/Fields/Types/TaxonomyField.php:58
+msgid "Load the value from the post's terms"
+msgstr ""
+
+#: src/Fields/Types/TaxonomyField.php:65
+msgid "Term objects"
+msgstr ""
+
+#: src/Fields/Types/TaxonomyField.php:66
+msgid "Term IDs"
+msgstr ""
+
+#. translators: 1: field label, 2: term ID
+#: src/Fields/Types/TaxonomyField.php:109
+#, php-format
+msgid "%1$s: term %2$d does not exist in this taxonomy."
+msgstr ""
+
+#: src/Fields/Types/TextareaField.php:15
+msgid "Text Area"
+msgstr ""
+
+#: src/Fields/Types/TextareaField.php:24
+#: assets/src/js/migration/components/ReportView.js:139
+msgid "Rows"
+msgstr ""
+
+#: src/Fields/Types/TextareaField.php:25
+#: src/Fields/Types/TextField.php:24
+msgid "Character limit"
+msgstr ""
+
+#. translators: 1: field label, 2: maximum characters
+#: src/Fields/Types/TextareaField.php:58
+#: src/Fields/Types/TextField.php:42
+#, php-format
+msgid "%1$s must be at most %2$d characters."
+msgstr ""
+
+#: src/Fields/Types/TimePickerField.php:15
+msgid "Time Picker"
+msgstr ""
+
+#: src/Fields/Types/TimePickerField.php:36
+msgid "HH:MM:SS"
+msgstr ""
+
+#: src/Fields/Types/TimePickerField.php:37
+msgid "HH:MM"
+msgstr ""
+
+#: src/Fields/Types/TrueFalseField.php:18
+msgid "True / False"
+msgstr ""
+
+#: src/Fields/Types/TrueFalseField.php:31
+msgid "Text shown next to the checkbox."
+msgstr ""
+
+#: src/Fields/Types/TrueFalseField.php:32
+msgid "Ticked by default"
+msgstr ""
+
+#: src/Fields/Types/TrueFalseField.php:33
+msgid "Show as a switch"
+msgstr ""
+
+#: src/Fields/Types/TrueFalseField.php:34
+msgid "On text"
+msgstr ""
+
+#: src/Fields/Types/TrueFalseField.php:35
+msgid "Off text"
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/TrueFalseField.php:55
+#, php-format
+msgid "%s must be ticked."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Fields/Types/UrlField.php:69
+#, php-format
+msgid "%s must be a valid URL."
+msgstr ""
+
+#: src/Fields/Types/UserField.php:20
+#: src/Location/Rules/UserFormRule.php:25
+#: src/Location/Rules/UserIdRule.php:25
+#: src/Location/Rules/UserRoleRule.php:25
+msgid "User"
+msgstr ""
+
+#: src/Fields/Types/UserField.php:47
+msgid "Filter by role"
+msgstr ""
+
+#: src/Fields/Types/UserField.php:47
+msgid "Leave empty to allow all roles."
+msgstr ""
+
+#: src/Fields/Types/UserField.php:55
+msgid "User array"
+msgstr ""
+
+#: src/Fields/Types/UserField.php:56
+msgid "User object"
+msgstr ""
+
+#: src/Fields/Types/UserField.php:57
+#: src/Location/Rules/UserIdRule.php:22
+msgid "User ID"
+msgstr ""
+
+#. translators: 1: field label, 2: user ID
+#: src/Fields/Types/UserField.php:101
+#, php-format
+msgid "%1$s: user %2$d is not available."
+msgstr ""
+
+#: src/Fields/Types/UserField.php:124
+msgid "Search users…"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:15
+msgid "WYSIWYG Editor"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:36
+msgid "Tabs"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:36
+msgid "Visual and Text"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:36
+msgid "Visual only"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:36
+msgid "Text only"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:37
+msgid "Toolbar"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:37
+#: assets/src/js/builder/components/TypePicker.js:5
+msgid "Basic"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:38
+msgid "Show the Add Media button"
+msgstr ""
+
+#: src/Fields/Types/WysiwygField.php:39
+msgid "Editor height (rows)"
+msgstr ""
+
+#: src/ImportExport/Bundle.php:142
+msgid "The file is not valid JSON."
+msgstr ""
+
+#: src/ImportExport/Bundle.php:151
+msgid "This looks like an Advanced Custom Fields export. Use Import / Migration to bring it in."
+msgstr ""
+
+#: src/ImportExport/Bundle.php:152
+msgid "This is not a Nsol Custom Fields export file."
+msgstr ""
+
+#: src/ImportExport/Bundle.php:156
+msgid "The file has an invalid format version."
+msgstr ""
+
+#. translators: 1: file format version, 2: supported version
+#: src/ImportExport/Bundle.php:162
+#, php-format
+msgid "The file uses export format %1$d, but this version of the plugin reads format %2$d and older. Update the plugin on this site and try again."
+msgstr ""
+
+#. translators: %s: section name
+#: src/ImportExport/Bundle.php:174
+#, php-format
+msgid "The \"%s\" section must be a list."
+msgstr ""
+
+#. translators: 1: section name, 2: limit
+#: src/ImportExport/Bundle.php:178
+#, php-format
+msgid "The \"%1$s\" section has more than %2$d items."
+msgstr ""
+
+#. translators: 1: section name, 2: item number
+#: src/ImportExport/Bundle.php:183
+#, php-format
+msgid "Item %2$d of \"%1$s\" is not an object."
+msgstr ""
+
+#. translators: %s: key in the file
+#: src/ImportExport/Bundle.php:190
+#, php-format
+msgid "Ignored \"%s\" (not part of this plugin's export format)."
+msgstr ""
+
+#: src/ImportExport/Bundle.php:193
+msgid "The file does not contain anything to import."
+msgstr ""
+
+#: src/ImportExport/Importer.php:135
+msgid "The group has no valid key."
+msgstr ""
+
+#: src/ImportExport/Importer.php:152
+msgid "A group with this key already exists (it is left as it is)."
+msgstr ""
+
+#: src/ImportExport/Importer.php:159
+#: src/ImportExport/Importer.php:325
+msgid "Imported as a new, inactive copy."
+msgstr ""
+
+#. translators: 1: field key, 2: group title
+#: src/ImportExport/Importer.php:173
+#, php-format
+msgid "The field \"%1$s\" already belongs to the group \"%2$s\" on this site."
+msgstr ""
+
+#: src/ImportExport/Importer.php:195
+msgid "The field has no valid key."
+msgstr ""
+
+#: src/ImportExport/Importer.php:205
+msgid "Choose the group to add this field to."
+msgstr ""
+
+#: src/ImportExport/Importer.php:205
+#: src/ImportExport/Importer.php:424
+msgid "The group this field should go into does not exist on this site."
+msgstr ""
+
+#. translators: %s: group title
+#: src/ImportExport/Importer.php:208
+#, php-format
+msgid "Into the group \"%s\"."
+msgstr ""
+
+#. translators: %s: group title
+#: src/ImportExport/Importer.php:220
+#, php-format
+msgid "This field already belongs to the group \"%s\"."
+msgstr ""
+
+#: src/ImportExport/Importer.php:232
+msgid "This group already has a field with this key (it is left as it is)."
+msgstr ""
+
+#. translators: %s: field name
+#: src/ImportExport/Importer.php:277
+#, php-format
+msgid "This group already has a different field named \"%s\"."
+msgstr ""
+
+#: src/ImportExport/Importer.php:302
+#: src/ImportExport/Importer.php:443
+msgid "This kind of item is not available on this site."
+msgstr ""
+
+#: src/ImportExport/Importer.php:312
+msgid "This is registered in code on this site and cannot be redefined here."
+msgstr ""
+
+#: src/ImportExport/Importer.php:320
+msgid "This already exists (it is left as it is)."
+msgstr ""
+
+#: src/Integrations/Elementor/Source.php:69
+msgid "(options page)"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/ColorTag.php:26
+msgid "Nsol Color Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/Controls.php:44
+msgid "Read from"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/Controls.php:48
+msgid "Current post, archive term or author"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/Controls.php:49
+msgid "Author of the current post"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/GalleryTag.php:26
+msgid "Nsol Gallery Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/ImageTag.php:26
+msgid "Nsol Image Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/NumberTag.php:26
+msgid "Nsol Number Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RelationshipTag.php:27
+msgid "Nsol Relationship Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RelationshipTag.php:40
+msgid "Link to the posts"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RelationshipTag.php:41
+#: src/Integrations/Elementor/Tags/TaxonomyTag.php:41
+msgid "Separator"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RepeaterTag.php:27
+msgid "Nsol Repeater / Group Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RepeaterTag.php:43
+#: src/Integrations/Elementor/Tags/UserTag.php:43
+msgid "Show"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RepeaterTag.php:47
+msgid "A sub field of one row"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RepeaterTag.php:48
+msgid "Number of rows"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RepeaterTag.php:52
+msgid "Sub field name"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/RepeaterTag.php:53
+msgid "Row number"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/TaxonomyTag.php:27
+msgid "Nsol Taxonomy Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/TaxonomyTag.php:40
+msgid "Link to the term archives"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/TextTag.php:26
+msgid "Nsol Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/UrlTag.php:26
+msgid "Nsol URL Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/UserTag.php:27
+msgid "Nsol User Field"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/UserTag.php:47
+msgid "Display name"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/UserTag.php:48
+msgid "First name"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/UserTag.php:49
+msgid "Last name"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/UserTag.php:50
+msgid "Nickname"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/UserTag.php:51
+msgid "Biography"
+msgstr ""
+
+#: src/Integrations/Elementor/Tags/UserTag.php:52
+msgid "Website"
+msgstr ""
+
+#: src/Integrations/WooCommerce/ProductOutput.php:108
+msgid "Additional information"
+msgstr ""
+
+#. translators: 1: variation number, 2: message
+#: src/Integrations/WooCommerce/VariationScreen.php:68
+#, php-format
+msgid "Variation #%1$d: %2$s"
+msgstr ""
+
+#: src/Location/AbstractRule.php:37
+msgid "Post"
+msgstr ""
+
+#. translators: %s: rule parameter
+#: src/Location/Matcher.php:72
+#, php-format
+msgid "Unknown location rule \"%s\"."
+msgstr ""
+
+#: src/Location/Matcher.php:75
+msgid "Invalid location rule operator."
+msgstr ""
+
+#: src/Location/Rules/AttachmentRule.php:19
+#: src/Location/Rules/AttachmentRule.php:22
+msgid "Attachment"
+msgstr ""
+
+#: src/Location/Rules/AttachmentRule.php:33
+msgid "All attachments"
+msgstr ""
+
+#: src/Location/Rules/AttachmentRule.php:34
+msgid "Images"
+msgstr ""
+
+#: src/Location/Rules/AttachmentRule.php:35
+msgid "Video"
+msgstr ""
+
+#: src/Location/Rules/AttachmentRule.php:36
+msgid "Audio"
+msgstr ""
+
+#: src/Location/Rules/AttachmentRule.php:37
+msgid "Documents and other applications"
+msgstr ""
+
+#: src/Location/Rules/AttachmentRule.php:38
+msgid "PDF"
+msgstr ""
+
+#: src/Location/Rules/BlockRule.php:34
+msgid "All blocks"
+msgstr ""
+
+#: src/Location/Rules/CommentRule.php:22
+#: src/Location/Rules/CommentRule.php:25
+msgid "Comment"
+msgstr ""
+
+#: src/Location/Rules/CommentRule.php:35
+msgid "All comments"
+msgstr ""
+
+#: src/Location/Rules/CommentRule.php:37
+msgid "Pingbacks"
+msgstr ""
+
+#: src/Location/Rules/NavMenuItemRule.php:22
+msgid "Menu Item Depth"
+msgstr ""
+
+#: src/Location/Rules/NavMenuItemRule.php:35
+msgid "All levels"
+msgstr ""
+
+#: src/Location/Rules/NavMenuItemRule.php:36
+msgid "Top level"
+msgstr ""
+
+#: src/Location/Rules/NavMenuItemRule.php:37
+msgid "Level 2"
+msgstr ""
+
+#: src/Location/Rules/NavMenuItemRule.php:38
+msgid "Level 3"
+msgstr ""
+
+#: src/Location/Rules/NavMenuItemRule.php:39
+msgid "Level 4"
+msgstr ""
+
+#: src/Location/Rules/NavMenuRule.php:34
+msgid "All menus"
+msgstr ""
+
+#: src/Location/Rules/OptionsPageRule.php:34
+msgid "All options pages"
+msgstr ""
+
+#: src/Location/Rules/PageParentRule.php:19
+msgid "Page Parent"
+msgstr ""
+
+#: src/Location/Rules/PageTemplateRule.php:19
+msgid "Page Template"
+msgstr ""
+
+#: src/Location/Rules/PageTemplateRule.php:25
+msgid "Default Template"
+msgstr ""
+
+#: src/Location/Rules/PageTypeRule.php:19
+msgid "Page Type"
+msgstr ""
+
+#: src/Location/Rules/PageTypeRule.php:26
+msgid "Front Page"
+msgstr ""
+
+#: src/Location/Rules/PageTypeRule.php:27
+msgid "Posts Page"
+msgstr ""
+
+#: src/Location/Rules/PageTypeRule.php:28
+msgid "Top Level Page (no parent)"
+msgstr ""
+
+#: src/Location/Rules/PageTypeRule.php:29
+msgid "Parent Page (has children)"
+msgstr ""
+
+#: src/Location/Rules/PageTypeRule.php:30
+msgid "Child Page (has parent)"
+msgstr ""
+
+#: src/Location/Rules/PostCategoryRule.php:19
+msgid "Post Category"
+msgstr ""
+
+#: src/Location/Rules/PostFormatRule.php:19
+msgid "Post Format"
+msgstr ""
+
+#: src/Location/Rules/PostFormatRule.php:25
+msgid "Standard"
+msgstr ""
+
+#: src/Location/Rules/PostTaxonomyRule.php:19
+msgid "Post Taxonomy Term"
+msgstr ""
+
+#: src/Location/Rules/TaxonomyRule.php:22
+msgid "Taxonomy Term Screen"
+msgstr ""
+
+#: src/Location/Rules/TaxonomyRule.php:25
+msgid "Taxonomy term"
+msgstr ""
+
+#: src/Location/Rules/TaxonomyRule.php:34
+msgid "All taxonomies"
+msgstr ""
+
+#: src/Location/Rules/UserFormRule.php:22
+msgid "User Form"
+msgstr ""
+
+#: src/Location/Rules/UserFormRule.php:35
+msgid "Add and edit forms"
+msgstr ""
+
+#: src/Location/Rules/UserFormRule.php:36
+msgid "Add user form"
+msgstr ""
+
+#: src/Location/Rules/UserFormRule.php:37
+msgid "Edit user / profile form"
+msgstr ""
+
+#: src/Location/Rules/UserRoleRule.php:22
+msgid "User Role"
+msgstr ""
+
+#: src/Location/Rules/UserRoleRule.php:34
+msgid "All roles"
+msgstr ""
+
+#: src/Location/Rules/WcProductCatRule.php:22
+msgid "Product Category"
+msgstr ""
+
+#: src/Location/Rules/WcProductCatRule.php:25
+#: src/Location/Rules/WcProductTypeRule.php:25
+#: src/Location/Rules/WcVariationCatRule.php:25
+#: src/Location/Rules/WcVariationRule.php:25
+msgid "WooCommerce"
+msgstr ""
+
+#: src/Location/Rules/WcProductTypeRule.php:22
+msgid "Product Type"
+msgstr ""
+
+#: src/Location/Rules/WcProductTypeRule.php:34
+msgid "All product types"
+msgstr ""
+
+#: src/Location/Rules/WcVariationCatRule.php:22
+msgid "Variation of Product Category"
+msgstr ""
+
+#: src/Location/Rules/WcVariationRule.php:22
+msgid "Product Variation"
+msgstr ""
+
+#: src/Location/Rules/WcVariationRule.php:31
+msgid "All variations"
+msgstr ""
+
+#. translators: %s: product type name
+#: src/Location/Rules/WcVariationRule.php:35
+#, php-format
+msgid "Variations of %s products"
+msgstr ""
+
+#: src/Migration/ConfigImporter.php:102
+msgid "Imported ACF fields"
+msgstr ""
+
+#. translators: %s: group title
+#. translators: %s: label
+#: src/Migration/ConfigImporter.php:369
+#: src/Migration/ConfigImporter.php:461
+#, php-format
+msgid "%s (ACF import)"
+msgstr ""
+
+#: src/Migration/Rollback.php:28
+#: src/Migration/Runner.php:202
+#: src/Migration/Runner.php:231
+#: src/Rest/MigrationController.php:220
+msgid "Migration run not found."
+msgstr ""
+
+#: src/Migration/Rollback.php:31
+msgid "A dry run changed nothing, so there is nothing to roll back."
+msgstr ""
+
+#: src/Migration/Rollback.php:34
+msgid "This run was already rolled back."
+msgstr ""
+
+#: src/Migration/Rollback.php:37
+msgid "Finish or cancel the run before rolling it back."
+msgstr ""
+
+#: src/Migration/Runner.php:55
+#: assets/src/js/migration/components/ChooseStep.js:148
+msgid "Choose what to import."
+msgstr ""
+
+#: src/Migration/Runner.php:105
+msgid "Confirm that you have a database backup before a real import. A dry run needs no backup."
+msgstr ""
+
+#: src/Migration/Runner.php:124
+msgid "The migration run could not be created."
+msgstr ""
+
+#: src/Migration/Runner.php:148
+msgid "That JSON folder is not one this site offers."
+msgstr ""
+
+#: src/Migration/Runner.php:156
+msgid "Paste or upload the ACF JSON."
+msgstr ""
+
+#: src/Migration/Runner.php:161
+msgid "Choose where to import from."
+msgstr ""
+
+#: src/Migration/Runner.php:234
+msgid "This run is already finished."
+msgstr ""
+
+#: src/Rest/BlocksController.php:68
+msgid "Unknown block."
+msgstr ""
+
+#: src/Rest/BlocksController.php:114
+msgid "The submitted fields are too large."
+msgstr ""
+
+#: src/Rest/BlocksController.php:127
+msgid "The block data is too large."
+msgstr ""
+
+#: src/Rest/BuilderController.php:131
+msgid "is equal to"
+msgstr ""
+
+#: src/Rest/BuilderController.php:132
+msgid "is not equal to"
+msgstr ""
+
+#: src/Rest/BuilderController.php:141
+msgid "Unknown location rule."
+msgstr ""
+
+#: src/Rest/BuilderController.php:165
+#: src/Rest/BuilderController.php:180
+#: src/Rest/BuilderController.php:192
+#: src/Storage/FieldGroupRepository.php:73
+#: src/Storage/FieldGroupRepository.php:167
+msgid "Field group not found."
+msgstr ""
+
+#: src/Rest/FieldAccess.php:76
+msgid "Send the values to save in \"fields\", for example {\"fields\":{\"name\":\"value\"}}."
+msgstr ""
+
+#: src/Rest/FieldAccess.php:79
+msgid "The submitted values are too large."
+msgstr ""
+
+#. translators: %s: comma separated field names
+#: src/Rest/FieldAccess.php:96
+#, php-format
+msgid "These fields do not exist or cannot be set here: %s"
+msgstr ""
+
+#: src/Rest/FieldAccess.php:119
+msgid "Some values are not valid; nothing was saved."
+msgstr ""
+
+#: src/Rest/FieldAccess.php:154
+msgid "Some values are not valid."
+msgstr ""
+
+#: src/Rest/MigrationController.php:190
+msgid "Cancel the run first."
+msgstr ""
+
+#: src/Rest/MigrationController.php:193
+msgid "Forgetting this run would remove your ability to roll it back. Roll it back first, or keep it."
+msgstr ""
+
+#: src/Rest/RelationController.php:65
+msgid "Unknown field."
+msgstr ""
+
+#: src/Rest/RelationController.php:77
+msgid "This field type has no searchable content."
+msgstr ""
+
+#: src/Rest/RelationController.php:156
+msgid "Enter a valid http or https URL."
+msgstr ""
+
+#: src/Rest/RelationController.php:166
+msgid "No embed is available for this URL."
+msgstr ""
+
+#: src/Rest/ValuesController.php:96
+msgid "Sorry, you are not allowed to read these values."
+msgstr ""
+
+#: src/Rest/ValuesController.php:96
+msgid "Sorry, you are not allowed to change these values."
+msgstr ""
+
+#: src/Rest/ValuesController.php:107
+msgid "The object does not exist."
+msgstr ""
+
+#: src/Rest/ValuesController.php:125
+msgid "The options page does not exist."
+msgstr ""
+
+#. translators: %s: chain of field group titles
+#: src/Storage/CloneGuard.php:42
+#, php-format
+msgid "This would create a circular clone reference: %s."
+msgstr ""
+
+#: src/Storage/FieldGroupRepository.php:93
+msgid "A field group with this key already exists."
+msgstr ""
+
+#. translators: %s: field key
+#: src/Storage/FieldGroupRepository.php:101
+#, php-format
+msgid "The field key \"%s\" already belongs to another field group."
+msgstr ""
+
+#: src/Storage/FieldGroupRepository.php:140
+msgid "The field group could not be read back after saving."
+msgstr ""
+
+#: src/Storage/GroupNormalizer.php:42
+msgid "A field group needs a title."
+msgstr ""
+
+#: src/Storage/GroupNormalizer.php:47
+msgid "Invalid field group key."
+msgstr ""
+
+#: src/Storage/GroupNormalizer.php:88
+msgid "Fields are nested too deeply."
+msgstr ""
+
+#: src/Storage/GroupNormalizer.php:98
+msgid "Too many fields in one group."
+msgstr ""
+
+#. translators: %s: field name
+#: src/Storage/GroupNormalizer.php:106
+#, php-format
+msgid "The field name \"%s\" is used more than once at the same level."
+msgstr ""
+
+#. translators: %s: field label
+#: src/Storage/GroupNormalizer.php:122
+#, php-format
+msgid "The conditional logic of \"%s\" refers to a field that is not available at this level."
+msgstr ""
+
+#: src/Storage/GroupNormalizer.php:148
+msgid "Every layout needs a label."
+msgstr ""
+
+#. translators: %s: layout name
+#: src/Storage/GroupNormalizer.php:156
+#, php-format
+msgid "The layout name \"%s\" is invalid."
+msgstr ""
+
+#. translators: %s: layout name
+#: src/Storage/GroupNormalizer.php:160
+#, php-format
+msgid "The layout name \"%s\" is used more than once."
+msgstr ""
+
+#: src/Storage/GroupNormalizer.php:166
+msgid "Invalid or repeated layout key."
+msgstr ""
+
+#. translators: %s: field type
+#: src/Storage/GroupNormalizer.php:205
+#, php-format
+msgid "Unknown field type \"%s\"."
+msgstr ""
+
+#: src/Storage/GroupNormalizer.php:210
+msgid "Every field needs a label."
+msgstr ""
+
+#. translators: %s: field name
+#: src/Storage/GroupNormalizer.php:219
+#, php-format
+msgid "The field name \"%s\" is invalid. Use letters, numbers, underscores and dashes, starting with a letter or underscore."
+msgstr ""
+
+#: src/Storage/GroupNormalizer.php:224
+msgid "Invalid field key."
+msgstr ""
+
+#. translators: %s: field key
+#: src/Storage/GroupNormalizer.php:228
+#, php-format
+msgid "The field key \"%s\" is used more than once."
+msgstr ""
+
+#: src/Storage/PostTypes.php:66
+msgid "Post Type Definitions"
+msgstr ""
+
+#: src/Storage/PostTypes.php:67
+msgid "Taxonomy Definitions"
+msgstr ""
+
+#: src/Storage/PostTypes.php:68
+msgid "Options Page Definitions"
+msgstr ""
+
+#: src/Storage/PostTypes.php:69
+msgid "Block Definitions"
+msgstr ""
+
+#: assets/src/js/blocks/Edit.js:27
+msgid "Show preview"
+msgstr ""
+
+#: assets/src/js/blocks/Edit.js:27
+msgid "Edit fields"
+msgstr ""
+
+#: assets/src/js/blocks/Edit.js:35
+msgid "The fields are shown in the block."
+msgstr ""
+
+#: assets/src/js/blocks/FieldsForm.js:38
+msgid "The fields could not be loaded."
+msgstr ""
+
+#: assets/src/js/blocks/FieldsForm.js:64
+msgid "The fields could not be saved."
+msgstr ""
+
+#: assets/src/js/blocks/FieldsForm.js:85
+msgid "Loading fields…"
+msgstr ""
+
+#: assets/src/js/blocks/FieldsForm.js:90
+msgid "No field group is assigned to this block yet. Create one with the location \"Block is equal to\" this block."
+msgstr ""
+
+#: assets/src/js/blocks/FieldsForm.js:107
+msgid "Some values were not accepted:"
+msgstr ""
+
+#: assets/src/js/blocks/Preview.js:22
+msgid "The preview could not be loaded."
+msgstr ""
+
+#: assets/src/js/blocks/Preview.js:34
+#: assets/src/js/fields/oembed.js:35
+msgid "Loading preview…"
+msgstr ""
+
+#: assets/src/js/blocks/Preview.js:37
+msgid "This block has no output yet. Fill in its fields."
+msgstr ""
+
+#: assets/src/js/builder/App.js:24
+msgid "Could not load the builder."
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:5
+msgid "has no value"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:6
+msgid "has any value"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:7
+msgid "value is equal to"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:8
+msgid "value is not equal to"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:9
+msgid "value contains"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:10
+msgid "value matches pattern"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:26
+msgid "Add another field to this group to use conditional logic."
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:33
+msgid "Conditional logic"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:40
+msgid "Show this field only if…"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:47
+#: assets/src/js/builder/components/LocationEditor.js:94
+msgid "or"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:53
+#: assets/src/js/builder/components/ConditionalEditor.js:100
+#: assets/src/js/builder/components/LocationEditor.js:97
+#: assets/src/js/builder/components/LocationEditor.js:111
+msgid "and"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:62
+msgid "(missing field)"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:70
+#: assets/src/js/builder/components/LocationEditor.js:44
+msgid "Operator"
+msgstr ""
+
+#: assets/src/js/builder/components/ConditionalEditor.js:105
+#: assets/src/js/builder/components/LocationEditor.js:116
+msgid "Add rule group (or)"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:10
+#: assets/src/js/builder/components/ListView.js:84
+msgid "Location"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:33
+msgid "Could not load the field group."
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:77
+msgid "Field group saved."
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:80
+#: assets/src/js/definitions/components/EditorView.js:80
+msgid "Saving failed."
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:88
+#: assets/src/js/definitions/components/EditorView.js:88
+msgid "You have unsaved changes. Leave without saving?"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:99
+msgid "All field groups"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:101
+msgid "New Field Group"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:101
+msgid "Edit Field Group"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:111
+#: assets/src/js/builder/components/EditorView.js:117
+msgid "Field group title"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:145
+#: assets/src/js/definitions/components/EditorView.js:165
+msgid "Saving…"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:145
+#: assets/src/js/definitions/components/EditorView.js:165
+msgid "Save Changes"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:147
+#: assets/src/js/definitions/components/EditorView.js:167
+msgid "Unsaved changes"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:175
+msgid "Position"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:176
+msgid "Normal (below content)"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:177
+msgid "Side"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:179
+msgid "Style"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:180
+msgid "Standard (WP metabox)"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:181
+msgid "Seamless (no metabox)"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:183
+msgid "Label placement"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:187
+msgid "Instruction placement"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:188
+msgid "Below labels"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:189
+msgid "Below fields"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:193
+msgid "WooCommerce: product screen"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:194
+msgid "Box below the editor"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:195
+msgid "Product data: General tab"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:196
+msgid "Product data: General tab, under the prices"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:197
+msgid "Product data: Inventory tab"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:198
+msgid "Product data: Shipping tab"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:199
+msgid "Product data: Advanced tab"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:200
+msgid "Product data: its own tab"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:202
+msgid "WooCommerce: show on the product page"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:203
+msgid "Do not show (use the template functions)"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:204
+msgid "Additional information table"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:205
+msgid "Its own product tab"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:206
+msgid "After the product summary"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:207
+msgid "After the add to cart button"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:212
+#: assets/src/js/builder/components/ListView.js:81
+msgid "Order"
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:214
+msgid "Groups with a lower number appear first."
+msgstr ""
+
+#: assets/src/js/builder/components/EditorView.js:219
+msgid "Shown at the top of the field group on the edit screen."
+msgstr ""
+
+#: assets/src/js/builder/components/FieldList.js:22
+msgid "No fields yet. Add your first field below."
+msgstr ""
+
+#: assets/src/js/builder/components/FieldList.js:45
+msgid "Delete this field? Values already saved on posts are kept."
+msgstr ""
+
+#: assets/src/js/builder/components/FieldList.js:58
+msgid "+ Add Field"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:43
+msgid "Changing the type removes the fields inside this field. Continue?"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:87
+msgid "(untitled field)"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:90
+msgid "required"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:93
+#: assets/src/js/builder/components/ListView.js:95
+msgid "Move up"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:96
+#: assets/src/js/builder/components/ListView.js:96
+msgid "Move down"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:103
+#: assets/src/js/builder/components/LayoutsEditor.js:71
+#: assets/src/js/builder/components/ListView.js:136
+#: assets/src/js/definitions/components/ListView.js:121
+msgid "Delete"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:111
+msgid "Field type"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:115
+msgid "Field label"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:117
+msgid "Shown on the edit screen."
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:120
+msgid "Field name"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:123
+msgid "Used in code and as the meta key. Letters, numbers, underscores and dashes."
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:124
+msgid "Changing the name of a saved field detaches it from values already stored under the old name."
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:129
+msgid "Instructions"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:137
+msgid "Required"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:143
+msgid "Default value"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:149
+msgid "Placeholder"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:158
+msgid "Sub fields"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:167
+msgid "Wrapper attributes"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:169
+msgid "Width (%)"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:173
+msgid "CSS class"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:177
+msgid "Element ID"
+msgstr ""
+
+#: assets/src/js/builder/components/FieldRow.js:189
+msgid "Field key:"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:21
+msgid "Layouts"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:23
+msgid "No layouts yet. Each layout is a kind of block editors can add, such as \"Hero\" or \"Two columns\"."
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:39
+msgid "(untitled layout)"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:42
+msgid "fields"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:46
+msgid "Move layout up"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:47
+msgid "Move layout down"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:66
+msgid "Delete this layout and its fields? Values already saved on posts are kept."
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:78
+msgid "Layout label"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:82
+msgid "Layout name"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:84
+msgid "Stored with the content and used in code to choose a template."
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:95
+msgid "Minimum uses"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:99
+msgid "Maximum uses"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:103
+msgid "Fields in this layout"
+msgstr ""
+
+#: assets/src/js/builder/components/LayoutsEditor.js:114
+msgid "+ Add Layout"
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:31
+#: assets/src/js/definitions/components/ListView.js:29
+msgid "Something went wrong."
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:72
+msgid "No field groups yet. A field group is a set of fields that appears on the edit screens you choose."
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:74
+msgid "Create your first field group"
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:85
+#: assets/src/js/definitions/components/ListView.js:68
+#: assets/src/js/migration/components/HistoryView.js:22
+#: assets/src/js/migration/components/OverviewStep.js:68
+msgid "Status"
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:86
+#: assets/src/js/definitions/components/ListView.js:69
+#: assets/src/js/migration/components/HistoryView.js:25
+msgid "Actions"
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:104
+#, js-format
+msgid "%d field"
+msgid_plural "%d fields"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/src/js/builder/components/ListView.js:105
+msgid "Not shown anywhere"
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:119
+#: assets/src/js/definitions/components/EditorView.js:107
+#: assets/src/js/definitions/components/ListView.js:104
+msgid "Edit"
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:121
+msgid "Field group duplicated (inactive)."
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:131
+#, js-format
+msgid "Permanently delete \"%s\" and its fields? Values saved on posts are kept. This cannot be undone."
+msgstr ""
+
+#: assets/src/js/builder/components/ListView.js:132
+msgid "Field group deleted."
+msgstr ""
+
+#: assets/src/js/builder/components/LocationEditor.js:16
+msgid "Could not load choices."
+msgstr ""
+
+#: assets/src/js/builder/components/LocationEditor.js:30
+msgid "Rule parameter"
+msgstr ""
+
+#: assets/src/js/builder/components/LocationEditor.js:87
+msgid "Show this field group if"
+msgstr ""
+
+#: assets/src/js/builder/components/LocationEditor.js:90
+msgid "No rules: this group will not be shown anywhere."
+msgstr ""
+
+#: assets/src/js/builder/components/SchemaFields.js:45
+msgid "Automatic (first text field)"
+msgstr ""
+
+#: assets/src/js/builder/components/TypePicker.js:6
+msgid "Content"
+msgstr ""
+
+#: assets/src/js/builder/components/TypePicker.js:7
+msgid "Relational"
+msgstr ""
+
+#: assets/src/js/builder/components/TypePicker.js:8
+msgid "Advanced"
+msgstr ""
+
+#: assets/src/js/builder/components/TypePicker.js:54
+msgid "Search field types…"
+msgstr ""
+
+#: assets/src/js/builder/components/TypePicker.js:55
+msgid "Search field types"
+msgstr ""
+
+#: assets/src/js/builder/components/TypePicker.js:72
+msgid "No matching field type."
+msgstr ""
+
+#: assets/src/js/definitions/App.js:24
+msgid "Could not load this screen."
+msgstr ""
+
+#: assets/src/js/definitions/components/EditorView.js:27
+msgid "Could not load this definition."
+msgstr ""
+
+#: assets/src/js/definitions/components/EditorView.js:77
+msgid "Saved."
+msgstr ""
+
+#. translators: %s: kind label, e.g. Post Type
+#: assets/src/js/definitions/components/EditorView.js:106
+msgid "New"
+msgstr ""
+
+#: assets/src/js/definitions/components/EditorView.js:119
+msgid "Fields appear on this page once a field group has the location \"Options Page is equal to\" this page."
+msgstr ""
+
+#: assets/src/js/definitions/components/EditorView.js:125
+msgid "Fields appear in this block once a field group has the location \"Block is equal to\" this block."
+msgstr ""
+
+#: assets/src/js/definitions/components/EditorView.js:152
+msgid "Changing the identifier of a saved definition detaches it from content that already uses the old one."
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:56
+#, js-format
+msgid "No %s defined yet."
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:58
+#, js-format
+msgid "Create your first %s"
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:65
+#: assets/src/js/migration/components/PreviewStep.js:96
+#: assets/src/js/migration/components/ReportView.js:86
+msgid "Name"
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:66
+msgid "Identifier"
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:67
+msgid "Source"
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:89
+msgid "Admin"
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:89
+msgid "block.json"
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:89
+msgid "Code"
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:98
+msgid "Registered in code"
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:106
+msgid "Duplicated (inactive)."
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:116
+#, js-format
+msgid "Delete \"%s\"? Content that already uses it is kept, but it stops being registered. This cannot be undone."
+msgstr ""
+
+#: assets/src/js/definitions/components/ListView.js:117
+msgid "Deleted."
+msgstr ""
+
+#. translators: %d: number chosen
+#: assets/src/js/fields/gallery.js:64
+#: assets/src/js/migration/components/Picker.js:56
+#, js-format
+msgid "%d selected"
+msgstr ""
+
+#: assets/src/js/fields/gallery.js:66
+#, js-format
+msgid "maximum %d"
+msgstr ""
+
+#: assets/src/js/fields/gallery.js:69
+#, js-format
+msgid "minimum %d"
+msgstr ""
+
+#: assets/src/js/fields/gallery.js:107
+msgid "Add to gallery"
+msgstr ""
+
+#: assets/src/js/fields/map.js:43
+msgid "Add a Google Maps API key under Custom Fields → Settings to enable the map and address search. You can still type an address and coordinates."
+msgstr ""
+
+#: assets/src/js/fields/map.js:53
+msgid "Google Maps could not be loaded. Check the API key."
+msgstr ""
+
+#: assets/src/js/fields/oembed.js:51
+msgid "Embed preview"
+msgstr ""
+
+#: assets/src/js/fields/oembed.js:58
+msgid "No preview available."
+msgstr ""
+
+#: assets/src/js/fields/picker.js:105
+msgid "Maximum reached"
+msgstr ""
+
+#: assets/src/js/fields/picker.js:134
+msgid "Search failed."
+msgstr ""
+
+#: assets/src/js/fields/picker.js:160
+msgid "Nothing found."
+msgstr ""
+
+#: assets/src/js/fields/picker.js:183
+msgid "Load more…"
+msgstr ""
+
+#: assets/src/js/migration/App.js:48
+msgid "Could not load the migration screen."
+msgstr ""
+
+#: assets/src/js/migration/App.js:64
+msgid "Could not read the source."
+msgstr ""
+
+#: assets/src/js/migration/App.js:93
+msgid "The preview could not be made."
+msgstr ""
+
+#: assets/src/js/migration/App.js:104
+msgid "The run could not be started."
+msgstr ""
+
+#: assets/src/js/migration/App.js:120
+msgid "Roll this import back? Field groups and definitions it created are removed, ones it changed are restored, copied options and added references are removed. ACF's own data is not touched."
+msgstr ""
+
+#. translators: %d: number of steps
+#: assets/src/js/migration/App.js:128
+#, js-format
+msgid "%d step(s) could not be undone."
+msgstr ""
+
+#: assets/src/js/migration/App.js:140
+msgid "Forget this run? Its report disappears, and so does the record that lets you roll it back."
+msgstr ""
+
+#: assets/src/js/migration/App.js:174
+msgid "Migrate from ACF"
+msgstr ""
+
+#: assets/src/js/migration/App.js:175
+msgid "History"
+msgstr ""
+
+#. translators: %d: number of fields
+#: assets/src/js/migration/components/ChooseStep.js:23
+#, js-format
+msgid "(%d fields)"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:36
+msgid "What to import"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:39
+msgid "1. Where from"
+msgstr ""
+
+#. translators: %d: number of groups
+#: assets/src/js/migration/components/ChooseStep.js:44
+#, js-format
+msgid "ACF field groups stored in the database (%d groups)"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:50
+msgid "Field groups registered in PHP code"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:51
+#: assets/src/js/migration/components/OverviewStep.js:80
+msgid "(needs ACF active)"
+msgstr ""
+
+#. translators: 1: folder, 2: number of files
+#: assets/src/js/migration/components/ChooseStep.js:58
+#, js-format
+msgid "ACF local JSON folder %1$s (%2$d files)"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:65
+msgid "An ACF export (paste JSON or choose a file)"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:71
+msgid "ACF JSON"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:74
+msgid "Or choose a .json file:"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:79
+msgid "Reading the source…"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:89
+msgid "2. What to import"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:107
+msgid "Which field groups"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:107
+msgid "No field groups were found in the chosen sources."
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:111
+msgid "Which fields, and where to put them"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:112
+msgid "Fields (top level)"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:114
+msgid "Add them to"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:116
+msgid "— a new field group —"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:122
+msgid "New group title"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:128
+msgid "Which post types"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:128
+msgid "No ACF post types were found."
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:129
+msgid "Which taxonomies"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:129
+msgid "No ACF taxonomies were found."
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:130
+msgid "Which options pages"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:130
+msgid "No ACF options pages were found."
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:133
+msgid "3. If something already exists here"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:145
+#: assets/src/js/migration/components/PreviewStep.js:121
+msgid "Back"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:146
+msgid "Preview what would happen"
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:148
+msgid "Choose a source."
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:148
+msgid "Paste or choose the JSON."
+msgstr ""
+
+#: assets/src/js/migration/components/ChooseStep.js:148
+msgid "Pick the fields and where they go."
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:11
+msgid "Import history"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:17
+msgid "Migration runs"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:20
+msgid "Run"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:21
+msgid "Type"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:24
+msgid "When"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:35
+#: assets/src/js/migration/components/RunStep.js:75
+msgid "Dry run"
+msgstr ""
+
+#. translators: 1: groups imported, 2: skipped, 3: failed
+#: assets/src/js/migration/components/HistoryView.js:37
+#, js-format
+msgid "%1$d groups, %2$d skipped, %3$d failed"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:40
+msgid "Report"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:40
+msgid "Open"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:41
+msgid "Resume"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:42
+msgid "Roll back"
+msgstr ""
+
+#: assets/src/js/migration/components/HistoryView.js:43
+msgid "Forget"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:7
+msgid "Installed, not active"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:8
+msgid "Not installed"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:34
+msgid "Could not count the existing data."
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:46
+msgid "What was found"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:50
+msgid "Back up your database first."
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:51
+msgid "The migration never changes or deletes ACF's field groups, fields, values or options, and every change it makes here can be rolled back. A backup is still the safest way to start."
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:57
+msgid "ACF is not running, but its field groups and values are still in the database, so they can be imported. Groups registered in PHP code can only be read while ACF is active."
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:62
+msgid "No ACF field groups, post types, taxonomies or options pages were found. You can still import from a JSON file."
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:66
+msgid "Advanced Custom Fields"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:69
+msgid "Version"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:70
+msgid "ACF Pro"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:70
+msgid "Not active"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:70
+msgid "(installed)"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:73
+msgid "Configuration"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:76
+msgid "Fields (all levels)"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:77
+#: assets/src/js/migration/util.js:7
+msgid "Custom post types"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:78
+#: assets/src/js/migration/util.js:8
+msgid "Custom taxonomies"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:79
+#: assets/src/js/migration/components/PreviewStep.js:43
+#: assets/src/js/migration/components/ReportView.js:85
+#: assets/src/js/migration/util.js:9
+msgid "Options pages"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:80
+msgid "Groups registered in PHP"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:81
+msgid "Local JSON folders"
+msgstr ""
+
+#. translators: %d: number of JSON files
+#: assets/src/js/migration/components/OverviewStep.js:81
+#, js-format
+msgid "(%d files)"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:84
+#: assets/src/js/migration/components/ReportView.js:109
+#: assets/src/js/migration/components/ReportView.js:111
+msgid "Existing data"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:85
+msgid "Counting existing data…"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:89
+msgid "Posts with ACF data"
+msgstr ""
+
+#. translators: %d: number of stored values
+#: assets/src/js/migration/components/OverviewStep.js:89
+#: assets/src/js/migration/components/OverviewStep.js:90
+#: assets/src/js/migration/components/OverviewStep.js:91
+#: assets/src/js/migration/components/OverviewStep.js:92
+#, js-format
+msgid "(%d stored fields)"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:90
+msgid "Users with ACF data"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:91
+msgid "Terms with ACF data"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:92
+msgid "Comments with ACF data"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:93
+#: assets/src/js/migration/components/ReportView.js:136
+#: assets/src/js/migration/components/ReportView.js:138
+#: assets/src/js/migration/util.js:10
+msgid "Options page values"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:98
+msgid "Count again"
+msgstr ""
+
+#: assets/src/js/migration/components/OverviewStep.js:104
+msgid "Choose what to import"
+msgstr ""
+
+#: assets/src/js/migration/components/Picker.js:18
+msgid "Nothing to import."
+msgstr ""
+
+#. translators: %d: number of items
+#: assets/src/js/migration/components/Picker.js:31
+#, js-format
+msgid "All (%d)"
+msgstr ""
+
+#: assets/src/js/migration/components/Picker.js:35
+msgid "Only the ones I pick"
+msgstr ""
+
+#: assets/src/js/migration/components/Picker.js:43
+msgid "Select shown"
+msgstr ""
+
+#: assets/src/js/migration/components/Picker.js:44
+msgid "Clear"
+msgstr ""
+
+#. translators: %d: number of things to check
+#: assets/src/js/migration/components/PreviewStep.js:17
+#, js-format
+msgid "%d to check"
+msgstr ""
+
+#: assets/src/js/migration/components/PreviewStep.js:20
+msgid "Field types this plugin does not have (left out; their saved values are untouched):"
+msgstr ""
+
+#: assets/src/js/migration/components/PreviewStep.js:43
+#: assets/src/js/migration/components/ReportView.js:85
+msgid "Post types"
+msgstr ""
+
+#: assets/src/js/migration/components/PreviewStep.js:50
+msgid "Nothing has been changed. This is what an import with your choices would do, checked with the same rules a real import uses."
+msgstr ""
+
+#. translators: 1: groups, 2: fields, 3: post types, 4: taxonomies, 5: options pages
+#: assets/src/js/migration/components/PreviewStep.js:55
+#, js-format
+msgid "The source has %1$d field groups with %2$d fields, %3$d post types, %4$d taxonomies and %5$d options pages."
+msgstr ""
+
+#. translators: %d: number of items that cannot be imported
+#: assets/src/js/migration/components/PreviewStep.js:60
+#, js-format
+msgid "%d item(s) cannot be imported as they are. The reason is shown next to each; the rest can still be imported."
+msgstr ""
+
+#: assets/src/js/migration/components/PreviewStep.js:61
+msgid "Nothing matches your choices."
+msgstr ""
+
+#. translators: 1: create, 2: update, 3: copy, 4: skip, 5: fail
+#: assets/src/js/migration/components/PreviewStep.js:65
+#, js-format
+msgid "Field groups: %1$d to create, %2$d to update, %3$d to copy, %4$d to skip, %5$d that cannot be imported"
+msgstr ""
+
+#: assets/src/js/migration/components/PreviewStep.js:73
+#: assets/src/js/migration/components/PreviewStep.js:96
+msgid "Check"
+msgstr ""
+
+#: assets/src/js/migration/components/PreviewStep.js:116
+msgid "I have a database backup (needed for a real import; a dry run does not need one)."
+msgstr ""
+
+#: assets/src/js/migration/components/PreviewStep.js:122
+msgid "Run as a dry run (changes nothing)"
+msgstr ""
+
+#: assets/src/js/migration/components/PreviewStep.js:123
+msgid "Import now"
+msgstr ""
+
+#. translators: %d: run number
+#: assets/src/js/migration/components/ReportView.js:41
+#, js-format
+msgid "Report for run #%d"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:43
+msgid "Real import"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:43
+msgid "Dry run: nothing was changed"
+msgstr ""
+
+#. translators: %d: seconds
+#: assets/src/js/migration/components/ReportView.js:45
+#, js-format
+msgid "%d s"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:47
+msgid "This run was rolled back. What it created was removed and what it changed was restored."
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:50
+msgid "Verification passed: every group was accounted for and nothing failed."
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:50
+msgid "Verification found things to look at (below)."
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:53
+msgid "Verification"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:55
+msgid "Original compared with imported"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:56
+msgid "Compared"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:56
+msgid "In ACF"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:56
+msgid "Imported"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:56
+msgid "Would import"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:56
+msgid "Note"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:62
+msgid "OK"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:62
+msgid "Needs a look"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:71
+msgid "Fields imported"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:71
+msgid "Left out"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:72
+msgid "No field groups were part of this run."
+msgstr ""
+
+#. translators: %d: number of fields
+#: assets/src/js/migration/components/ReportView.js:78
+#, js-format
+msgid "%d unsupported"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:94
+msgid "Failed records"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:101
+msgid "Unsupported field types"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:102
+msgid "These fields were left out. Their saved values were not touched."
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:112
+msgid "Stored in"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:112
+msgid "Objects"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:112
+msgid "Stored fields"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:112
+msgid "With a definition"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:112
+msgid "Without"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:112
+msgid "Problems"
+msgstr ""
+
+#. translators: %d: number of references
+#: assets/src/js/migration/components/ReportView.js:117
+#, js-format
+msgid "%d missing field reference(s) were %s."
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:117
+msgid "added"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:117
+msgid "found (not added in a dry run)"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:120
+msgid "Values that point at something that no longer exists"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:126
+msgid "Field keys with no definition here"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:127
+msgid "Values exist for these ACF fields but no imported group defines them (they belong to groups you did not import, or fields that were deleted in ACF)."
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:139
+#: assets/src/js/migration/util.js:59
+msgid "Copied"
+msgstr ""
+
+#. translators: %d: number of notes
+#: assets/src/js/migration/components/ReportView.js:147
+#, js-format
+msgid "Settings that could not be carried over (%d)"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:153
+msgid "Download the report (JSON)"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:154
+msgid "Roll back this import"
+msgstr ""
+
+#: assets/src/js/migration/components/ReportView.js:155
+msgid "Start another"
+msgstr ""
+
+#: assets/src/js/migration/components/RunStep.js:39
+msgid "The server did not answer. The run is saved; you can continue it."
+msgstr ""
+
+#: assets/src/js/migration/components/RunStep.js:75
+msgid "Importing"
+msgstr ""
+
+#. translators: 1: run number, 2: status
+#: assets/src/js/migration/components/RunStep.js:77
+#, js-format
+msgid "Run #%1$d: %2$s"
+msgstr ""
+
+#: assets/src/js/migration/components/RunStep.js:80
+msgid "Migration progress"
+msgstr ""
+
+#: assets/src/js/migration/components/RunStep.js:86
+msgid "This run was cancelled. What it already did can be rolled back from History."
+msgstr ""
+
+#: assets/src/js/migration/components/RunStep.js:91
+msgid "Continue"
+msgstr ""
+
+#: assets/src/js/migration/util.js:5
+msgid "All groups, or only the ones you pick."
+msgstr ""
+
+#: assets/src/js/migration/util.js:6
+msgid "Pick fields and add them to a group."
+msgstr ""
+
+#: assets/src/js/migration/util.js:9
+msgid "The pages themselves (menu, capability, icon)."
+msgstr ""
+
+#: assets/src/js/migration/util.js:10
+msgid "Copied to this plugin. ACF's own rows are left as they are."
+msgstr ""
+
+#: assets/src/js/migration/util.js:11
+msgid "Check existing data"
+msgstr ""
+
+#: assets/src/js/migration/util.js:11
+msgid "Reads posts, users, terms and options to confirm every saved value has a definition and points at things that still exist. Changes nothing."
+msgstr ""
+
+#: assets/src/js/migration/util.js:12
+msgid "Add missing field references"
+msgstr ""
+
+#: assets/src/js/migration/util.js:12
+msgid "Adds the hidden \"_field\" row for values that lack one. Only adds; never changes a value."
+msgstr ""
+
+#: assets/src/js/migration/util.js:16
+msgid "Everything"
+msgstr ""
+
+#: assets/src/js/migration/util.js:17
+msgid "Field groups only"
+msgstr ""
+
+#: assets/src/js/migration/util.js:18
+msgid "Only check my data"
+msgstr ""
+
+#: assets/src/js/migration/util.js:22
+msgid "Skip what already exists"
+msgstr ""
+
+#: assets/src/js/migration/util.js:22
+msgid "Safest. Items that already exist here are left exactly as they are."
+msgstr ""
+
+#: assets/src/js/migration/util.js:23
+msgid "Refreshes existing items from ACF. Fields that exist only here are kept. The previous version is saved so you can roll back."
+msgstr ""
+
+#: assets/src/js/migration/util.js:24
+msgid "Create a copy with a new identifier"
+msgstr ""
+
+#: assets/src/js/migration/util.js:24
+msgid "Imports a second, inactive copy with new keys, so nothing existing is touched."
+msgstr ""
+
+#: assets/src/js/migration/util.js:28
+msgid "Importing post types"
+msgstr ""
+
+#: assets/src/js/migration/util.js:29
+msgid "Importing taxonomies"
+msgstr ""
+
+#: assets/src/js/migration/util.js:30
+msgid "Importing options pages"
+msgstr ""
+
+#: assets/src/js/migration/util.js:31
+msgid "Importing field groups"
+msgstr ""
+
+#: assets/src/js/migration/util.js:32
+msgid "Copying options page values"
+msgstr ""
+
+#: assets/src/js/migration/util.js:33
+msgid "Checking post data"
+msgstr ""
+
+#: assets/src/js/migration/util.js:34
+msgid "Checking user data"
+msgstr ""
+
+#: assets/src/js/migration/util.js:35
+msgid "Checking term data"
+msgstr ""
+
+#: assets/src/js/migration/util.js:36
+msgid "Checking comment data"
+msgstr ""
+
+#: assets/src/js/migration/util.js:37
+msgid "Checking options data"
+msgstr ""
+
+#: assets/src/js/migration/util.js:38
+msgid "Adding missing references"
+msgstr ""
+
+#: assets/src/js/migration/util.js:39
+msgid "Verifying and writing the report"
+msgstr ""
+
+#: assets/src/js/migration/util.js:43
+msgid "Waiting"
+msgstr ""
+
+#: assets/src/js/migration/util.js:44
+msgid "Running"
+msgstr ""
+
+#: assets/src/js/migration/util.js:45
+msgid "Complete"
+msgstr ""
+
+#: assets/src/js/migration/util.js:46
+msgid "Interrupted"
+msgstr ""
+
+#: assets/src/js/migration/util.js:47
+msgid "Cancelled"
+msgstr ""
+
+#: assets/src/js/migration/util.js:48
+msgid "Rolled back"
+msgstr ""
+
+#: assets/src/js/migration/util.js:54
+msgid "Will copy"
+msgstr ""

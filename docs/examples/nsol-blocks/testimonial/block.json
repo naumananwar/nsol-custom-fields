@@ -1,0 +1,13 @@
+{
+	"name": "acme/testimonial-json",
+	"title": "Testimonial (block.json)",
+	"category": "text",
+	"icon": "format-quote",
+	"keywords": [ "quote", "review" ],
+	"supports": { "align": [ "wide", "full" ], "anchor": true },
+	"nsol": {
+		"renderTemplate": "render.php",
+		"mode": "preview",
+		"jsx": false
+	}
+}

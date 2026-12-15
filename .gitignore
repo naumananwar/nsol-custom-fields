@@ -1,0 +1,14 @@
+node_modules/
+vendor/
+.phpunit.result.cache
+.phpunit.cache/
+dist/
+/vendor/
+/dist/
+.DS_Store
+*.zip
+*.log
+.env
+.idea/
+.vscode/
+.claude/
